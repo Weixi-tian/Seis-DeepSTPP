@@ -1,0 +1,98 @@
+seed_everything: 1554
+catalog:
+    Mcut: 1.0
+    area_km: 10306.063185775638
+    path: ../Datasets/QTM/SanJac_catalog.csv
+    auxiliary_start: 2008-01-01 00:00:00
+    train_nll_start: 2009-01-01 00:00:00
+    val_nll_start: 2014-01-01 00:00:00
+    test_nll_start: 2016-01-01 00:00:00
+    test_nll_end: 2018-01-01 00:00:00
+    auxiliary: True
+
+data:
+    kde_path: null
+    batch_size: 128
+    seq_len: &seq_info 500
+    stride: 1
+    num_workers: 8
+    magnitude: &magnitude False
+    normalized: True
+    name: &name_info SanJac_M10_deepstpp
+
+
+model:
+    temporal_kernel_type: 'exp'
+    spatial_kernel_type: 'gaussian'
+    mag_use: False 
+    ghost_use: false
+    background_type: 'no_bg' # 'mu_constant' or 'mu_var'  or 'ghost' or 'no_bg'
+    seq_len: *seq_info
+    num_points: *seq_info
+    learning_rate: 0.0003
+    step_size: 50
+    gamma: 0.2
+    enc:
+          emb_dim: 128
+          seq_len: 20
+          z_dim: 128
+          dropout: 0
+          num_head: 2
+          enc_n_layers: 3
+          enc_hid_dim: 128
+          magnitude: *magnitude 
+    mu_dec:
+          dec_hid_dim: 128
+          dec_n_layers: 3
+          softplus: true
+    k_dec: 
+          dec_hid_dim: 128
+          dec_n_layers: 3
+          softplus: true
+    b_dec:
+          dec_hid_dim: 128
+          dec_n_layers: 3
+          softplus: true
+    s_dec:
+          dec_hid_dim: 128
+          dec_n_layers: 3
+          softplus: true
+    alpha_dec:
+          dec_hid_dim: 128
+          dec_n_layers: 3
+          softplus: true
+    c_dec:
+          dec_hid_dim: 128
+          dec_n_layers: 3
+          softplus: true
+    omega_dec:
+          dec_hid_dim: 128
+          dec_n_layers: 3
+          softplus: true
+    d_dec:
+          dec_hid_dim: 128
+          dec_n_layers: 3
+          softplus: true
+    gamma_dec:
+          dec_hid_dim: 128
+          dec_n_layers: 3
+          softplus: true
+    rho_dec:
+          dec_hid_dim: 128
+          dec_n_layers: 3
+          softplus: true
+    beta: 1.0e-3
+    sample: False
+
+train:
+    max_epochs: 100
+    checkpoint:
+        path: "checkpoints" 
+    early_stopping:
+        patience: 20
+        bad: 0
+
+output:
+    ll_value_path: "outputs/loglikelihood_mean/${data.name}_ll_values_len${data.seq_len}_${model.temporal_kernel_type}_${model.spatial_kernel_type}_${model.background_type}_${seed_everything}.json"
+    ll_value_each_event: "outputs/loglikelihood/${data.name}_ll_values_len${data.seq_len}_${model.temporal_kernel_type}_${model.spatial_kernel_type}_${model.background_type}_${seed_everything}"
+    params_each_event: "outputs/params/${data.name}_ll_values_len${data.seq_len}_${model.temporal_kernel_type}_${model.spatial_kernel_type}_${model.background_type}_${seed_everything}"

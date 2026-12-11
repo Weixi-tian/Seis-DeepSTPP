@@ -1,0 +1,28 @@
+# SeisDeepSTPP → CSEP California forecast configuration
+
+model:
+  name: SeisDeepSTPP
+  n_history: null       # null → use loader.seq_len (1000)
+  n_simulations: 10000
+  n_steps: 10000
+  seed: 42
+
+paths:
+  output_dir: outputs/forecast
+  checkpoints: results_for_reproduction/checkpoints/ComCat_M25_deepstppmag2_ll_values_len1000_power_law_power_law_mu_kde_deep_1554_latest_best.pt
+
+periods:
+  test:
+    start: "2007-08-01"
+    end:   "2008-08-01" 
+    output_file: DeepSTPP_1day_test.pkl
+  benchmark:
+    start: "2007-08-01"
+    end:   "2018-07-01"
+    output_file: DeepSTPP_1day.pkl
+  # Exploratory only; the bundled ComCat catalog ends on 2020-01-16.
+  # Update the catalog before forecasting beyond its observed coverage.
+  extended:
+    start: "2018-07-01"
+    end:   "2026-01-02"
+    output_file: DeepSTPP_extended_1day.pkl
