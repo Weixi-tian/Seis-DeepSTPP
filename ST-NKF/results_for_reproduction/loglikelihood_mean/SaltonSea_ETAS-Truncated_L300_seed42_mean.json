@@ -1,0 +1,28 @@
+{
+  "catalog": "SaltonSea",
+  "model": "ETAS-Truncated",
+  "history_length": 300,
+  "seed": 42,
+  "area_km2": 8300.518158068538,
+  "auxiliary_events": 2144,
+  "scores": {
+    "train": {
+      "n_events": 36636,
+      "mean_total_ll": -0.6463853716850281,
+      "mean_temporal_ll": 3.8172638416290283,
+      "mean_spatial_ll": -4.463649749755859
+    },
+    "val": {
+      "n_events": 2682,
+      "mean_total_ll": -2.7224857807159424,
+      "mean_temporal_ll": 0.9922202825546265,
+      "mean_spatial_ll": -3.7147061824798584
+    },
+    "test": {
+      "n_events": 4100,
+      "mean_total_ll": -0.5042941570281982,
+      "mean_temporal_ll": 2.26043963432312,
+      "mean_spatial_ll": -2.7647337913513184
+    }
+  }
+}

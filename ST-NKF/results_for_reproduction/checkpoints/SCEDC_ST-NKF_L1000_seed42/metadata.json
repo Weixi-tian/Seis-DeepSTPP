@@ -1,0 +1,30 @@
+{
+  "format_version": 1,
+  "run": {
+    "mode": "neural",
+    "catalog": "SCEDC",
+    "history_length": 1000,
+    "seed": 42,
+    "magnitude_cutoff": 2.5,
+    "network": {
+      "size_layer": 5,
+      "size_nn": 32
+    },
+    "catalog_sha256": "7508a458aa9d27a43f8bfc831ce0a6bffe035138827f23c6ddb97f67d494aa47",
+    "split_days": {
+      "auxiliary_start": 4018.0,
+      "training_start": 5479.0,
+      "validation_start": 12784.0,
+      "testing_start": 16071.0,
+      "testing_end": 18262.0
+    }
+  },
+  "area_km2": 406963.70523318584,
+  "normalization": {
+    "max_time": 733.4644645833323,
+    "max_mag": 7.3,
+    "max_dis": 874.9132493318058
+  },
+  "background_mu": 8.054213367358898e-07,
+  "weights_sha256": "955ad1416dfc1058393b8cd9e20d1b3b43f8e90bac69feea206df5729bf5b34f"
+}

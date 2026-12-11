@@ -1,0 +1,28 @@
+{
+  "catalog": "ComCat",
+  "model": "ST-NKF",
+  "history_length": 300,
+  "seed": 42,
+  "area_km2": 959822.9591782562,
+  "auxiliary_events": 11846,
+  "scores": {
+    "train": {
+      "n_events": 44276,
+      "mean_total_ll": -7.6679558753967285,
+      "mean_temporal_ll": 1.4582958221435547,
+      "mean_spatial_ll": -9.126252174377441
+    },
+    "val": {
+      "n_events": 14792,
+      "mean_total_ll": -8.345405578613281,
+      "mean_temporal_ll": 1.1603705883026123,
+      "mean_spatial_ll": -9.505775451660156
+    },
+    "test": {
+      "n_events": 9407,
+      "mean_total_ll": -7.445740222930908,
+      "mean_temporal_ll": 1.491202712059021,
+      "mean_spatial_ll": -8.936944007873535
+    }
+  }
+}

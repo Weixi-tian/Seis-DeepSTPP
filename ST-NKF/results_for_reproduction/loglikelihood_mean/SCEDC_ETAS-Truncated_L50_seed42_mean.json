@@ -1,0 +1,28 @@
+{
+  "catalog": "SCEDC",
+  "model": "ETAS-Truncated",
+  "history_length": 50,
+  "seed": 42,
+  "area_km2": 406963.70523318584,
+  "auxiliary_events": 4242,
+  "scores": {
+    "train": {
+      "n_events": 25257,
+      "mean_total_ll": -7.6235175132751465,
+      "mean_temporal_ll": 1.2724589109420776,
+      "mean_spatial_ll": -8.895977020263672
+    },
+    "val": {
+      "n_events": 9089,
+      "mean_total_ll": -7.7698283195495605,
+      "mean_temporal_ll": 1.141038179397583,
+      "mean_spatial_ll": -8.910866737365723
+    },
+    "test": {
+      "n_events": 5000,
+      "mean_total_ll": -6.311944007873535,
+      "mean_temporal_ll": 1.8876525163650513,
+      "mean_spatial_ll": -8.199596405029297
+    }
+  }
+}

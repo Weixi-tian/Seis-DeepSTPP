@@ -1,0 +1,283 @@
+time,latitude,longitude,depth,mag,magType,nst,gap,dmin,rms,net,id,updated,place,type,horizontalError,depthError,magError,magNst,status,locationSource,magSource
+1954-07-04T05:27:21.230Z,33.0598333,-116.1566667,6,3.63,ml,5,257,0.5759,0.49,ci,ci3300002,2016-01-28T17:55:21.460Z,"10km SSW of Ocotillo Wells, CA",earthquake,3.53,31.61,0.013,7,reviewed,ci,ci
+1954-07-04T19:13:31.690Z,35.2748333,-118.8268333,6,3.67,ml,11,153,0.4069,0.64,ci,ci3300004,2016-01-28T18:18:08.550Z,"7km N of Arvin, CA",earthquake,1.85,31.61,0.208,11,reviewed,ci,ci
+1954-07-05T10:03:31.470Z,34.186,-116.4553333,6,2.48,mh,6,268,0.3801,0.34,ci,ci3300003,2016-01-28T18:13:37.220Z,"8km NNW of Yucca Valley, CA",earthquake,2.17,31.61,0.283,12,reviewed,ci,ci
+1954-07-05T15:07:44.720Z,35.2885,-118.4701667,6,3.03,ml,9,91,0.3735,0.52,ci,ci3300005,2016-01-28T18:27:21.440Z,"18km N of Tehachapi, CA",earthquake,1.13,31.61,0.112,10,reviewed,ci,ci
+1954-07-06T11:13:23.420Z,39.42,-118.566,10,6.2,mw,,,,,iscgem,iscgem890822,2024-01-29T09:22:38.398Z,"The 1954 Rainbow Mountain, Nevada Earthquake",earthquake,,3.7,0.3,,reviewed,iscgem,iscgem
+1954-07-06T11:18:04.000Z,39.42,-118.53,,5.5,ml,,,,,ushis,ushis1942,2018-06-04T20:43:44.000Z,"16 km E of Fallon Station, Nevada",earthquake,,,,,reviewed,ushis,brk
+1954-07-06T11:26:55.000Z,39.42,-118.53,,4.8,ml,,,,,ushis,ushis1943,2018-06-04T20:43:44.000Z,"16 km E of Fallon Station, Nevada",earthquake,,,,,reviewed,ushis,brk
+1954-07-06T11:41:00.000Z,39.42,-118.53,,4.5,ml,,,,,ushis,ushis1944,2018-06-04T20:43:44.000Z,"16 km E of Fallon Station, Nevada",earthquake,,,,,reviewed,ushis,brk
+1954-07-06T11:49:00.000Z,39.42,-118.53,,5.7,ml,,,,,ushis,ushis1945,2018-06-04T20:43:44.000Z,"16 km E of Fallon Station, Nevada",earthquake,,,,,reviewed,ushis,brk
+1954-07-06T12:53:59.000Z,39.42,-118.53,,4.5,ml,,,,,ushis,ushis1946,2018-06-04T20:43:44.000Z,"16 km E of Fallon Station, Nevada",earthquake,,,,,reviewed,ushis,brk
+1954-07-06T13:15:11.000Z,39.42,-118.53,,5.2,ml,,,,,ushis,ushis1947,2018-06-04T20:43:44.000Z,"16 km E of Fallon Station, Nevada",earthquake,,,,,reviewed,ushis,brk
+1954-07-06T13:36:01.000Z,39.42,-118.53,,4.5,ml,,,,,ushis,ushis1948,2018-06-04T20:43:44.000Z,"16 km E of Fallon Station, Nevada",earthquake,,,,,reviewed,ushis,brk
+1954-07-06T14:55:15.000Z,39.42,-118.53,,4.5,ml,,,,,ushis,ushis1949,2018-06-04T20:43:44.000Z,"16 km E of Fallon Station, Nevada",earthquake,,,,,reviewed,ushis,brk
+1954-07-06T17:35:13.540Z,33.815,-118.6258333,6,2.92,ml,4,257,0.5033,0.62,ci,ci3300006,2016-01-28T18:04:24.660Z,"21km WSW of Manhattan Beach, CA",earthquake,3.46,31.61,0.151,6,reviewed,ci,ci
+1954-07-06T22:07:44.820Z,39.242,-118.599,10,5.9,mw,,,,,iscgem,iscgem890827,2022-04-26T17:44:50.064Z,"21 km SSE of Fallon Station, Nevada",earthquake,,4.5,0.3,,reviewed,iscgem,iscgem
+1954-07-07T06:11:08.000Z,39.42,-118.53,,4.6,ml,,,,,ushis,ushis1951,2018-06-04T20:43:44.000Z,"16 km E of Fallon Station, Nevada",earthquake,,,,,reviewed,ushis,brk
+1954-07-07T06:25:00.490Z,34.917,-118.9908333,8.52,2.88,ml,7,94,0.08724,0.37,ci,ci3300007,2016-01-28T18:04:25.160Z,"6km WSW of Grapevine, CA",earthquake,0.71,1.07,0.146,9,reviewed,ci,ci
+1954-07-08T02:13:55.000Z,39.42,-118.53,,4.8,ml,,,,,ushis,ushis1952,2018-06-04T20:43:44.000Z,"16 km E of Fallon Station, Nevada",earthquake,,,,,reviewed,ushis,brk
+1954-07-08T04:08:19.000Z,39.42,-118.53,,4.5,ml,,,,,ushis,ushis1953,2018-06-04T20:43:44.000Z,"16 km E of Fallon Station, Nevada",earthquake,,,,,reviewed,ushis,brk
+1954-07-08T12:55:10.000Z,39.42,-118.53,,4.7,ml,,,,,ushis,ushis1954,2018-06-04T20:43:44.000Z,"16 km E of Fallon Station, Nevada",earthquake,,,,,reviewed,ushis,brk
+1954-07-08T19:31:57.000Z,39.42,-118.53,,5.3,ml,,,,,ushis,ushis1955,2018-06-04T20:43:44.000Z,"16 km E of Fallon Station, Nevada",earthquake,,,,,reviewed,ushis,brk
+1954-07-09T08:50:03.000Z,39.42,-118.53,,4.9,ml,,,,,ushis,ushis1956,2018-06-04T20:43:44.000Z,"16 km E of Fallon Station, Nevada",earthquake,,,,,reviewed,ushis,brk
+1954-07-09T17:22:31.290Z,33.946,-116.4326667,6,3.11,ml,7,238,0.4933,0.49,ci,ci3300008,2016-01-28T17:59:38.260Z,"7km ESE of Desert Hot Springs, CA",earthquake,2.25,31.61,0.232,7,reviewed,ci,ci
+1954-07-10T01:22:20.000Z,39.42,-118.53,,4.6,ml,,,,,ushis,ushis1957,2018-06-04T20:43:44.000Z,"16 km E of Fallon Station, Nevada",earthquake,,,,,reviewed,ushis,brk
+1954-07-10T06:19:43.040Z,35.0676667,-119.0908333,6,2.68,ml,8,86,0.5955,0.49,ci,ci3300009,2016-01-28T18:04:25.660Z,"20km NW of Grapevine, CA",earthquake,1.08,31.61,0.07,11,reviewed,ci,ci
+1954-07-10T12:27:40.120Z,32.9966667,-116.6513333,6,2.85,ml,4,322,0.3977,0.48,ci,ci3300010,2016-01-28T18:04:26.150Z,"10km SSW of Julian, CA",earthquake,5.25,31.61,0.167,5,reviewed,ci,ci
+1954-07-10T23:40:37.800Z,35.0415,-116.9128333,6,2.55,ml,8,213,0.7979,0.69,ci,ci3300011,2016-01-28T18:27:22.010Z,"19km NNE of Barstow, CA",earthquake,2.6,31.61,0.301,6,reviewed,ci,ci
+1954-07-11T07:04:00.000Z,39.42,-118.53,,4.6,ml,,,,,ushis,ushis1958,2018-06-04T20:43:44.000Z,"16 km E of Fallon Station, Nevada",earthquake,,,,,reviewed,ushis,brk
+1954-07-11T09:58:12.000Z,39.42,-118.53,,4.6,ml,,,,,ushis,ushis1959,2018-06-04T20:43:44.000Z,"16 km E of Fallon Station, Nevada",earthquake,,,,,reviewed,ushis,brk
+1954-07-11T17:06:40.100Z,35.3856667,-118.4873333,6,2.59,ml,9,116,0.2767,0.56,ci,ci3300012,2016-01-28T18:23:03.270Z,"22km S of Bodfish, CA",earthquake,1.75,31.61,0.196,10,reviewed,ci,ci
+1954-07-12T10:17:06.000Z,39.42,-118.53,,4.5,ml,,,,,ushis,ushis1960,2018-06-04T20:43:44.000Z,"16 km E of Fallon Station, Nevada",earthquake,,,,,reviewed,ushis,brk
+1954-07-12T16:05:25.000Z,39.42,-118.53,,4.6,ml,,,,,ushis,ushis1961,2018-06-04T20:43:44.000Z,"16 km E of Fallon Station, Nevada",earthquake,,,,,reviewed,ushis,brk
+1954-07-14T07:49:37.890Z,33.394,-118.2266667,6,3.35,ml,8,230,0.7539,0.62,ci,ci3300013,2016-01-28T17:55:21.960Z,"11km ENE of Avalon, CA",earthquake,2.06,31.61,0.196,10,reviewed,ci,ci
+1954-07-15T22:33:45.730Z,34.9245,-118.9806667,15.11,3.54,ml,10,94,0.08467,0.39,ci,ci3300014,2016-01-28T18:04:26.650Z,"5km WSW of Grapevine, CA",earthquake,0.67,1.27,0.076,12,reviewed,ci,ci
+1954-07-15T23:40:02.630Z,35.3143333,-118.5951667,6,2.64,ml,10,84,0.3615,0.52,ci,ci3300015,2016-01-28T18:13:37.710Z,"24km ENE of Arvin, CA",earthquake,1.12,31.61,0.166,9,reviewed,ci,ci
+1954-07-16T07:00:21.280Z,35.45,-118.813,12.44,2.31,ml,6,105,0.2507,0.73,ci,ci3300016,2016-01-28T18:08:46.940Z,"19km E of Oildale, CA",earthquake,6.99,11.74,0.359,5,reviewed,ci,ci
+1954-07-16T21:12:50.890Z,34.9966667,-116.9261667,6,3.23,ml,9,207,0.9842,0.42,ci,ci3300017,2016-01-28T18:18:09.080Z,"14km NE of Barstow, CA",earthquake,1.63,31.61,0.244,10,reviewed,ci,ci
+1954-07-17T10:12:32.060Z,35.3178333,-118.5691667,6,2.87,ml,10,85,0.3528,0.44,ci,ci3300018,2016-01-28T17:59:38.750Z,"23km NNW of Tehachapi, CA",earthquake,0.89,31.61,0.214,9,reviewed,ci,ci
+1954-07-17T15:36:46.490Z,35.0451667,-119.0976667,0,2.76,ml,8,160,0.2373,0.74,ci,ci3300019,2016-01-28T18:18:09.570Z,"19km NW of Grapevine, CA",earthquake,2.03,3.5,0.125,6,reviewed,ci,ci
+1954-07-17T16:07:34.400Z,33.9615,-118.5716667,6,3.22,ml,9,197,0.3812,0.62,ci,ci3300020,2016-01-28T18:04:27.180Z,"10km SW of Santa Monica, CA",earthquake,2.54,31.61,0.122,9,reviewed,ci,ci
+1954-07-17T22:02:37.480Z,38.711,-116.3483333,6,3.87,ml,2,337,2.225,0.54,ci,ci3300021,2016-01-28T18:13:38.210Z,"105km NE of Tonopah, NV",earthquake,6.43,31.61,0.084,4,reviewed,ci,ci
+1954-07-18T13:58:51.280Z,35.3238333,-118.519,6,3.67,ml,13,88,0.3402,0.56,ci,ci3300023,2016-01-28T18:18:40.010Z,"22km NNW of Tehachapi, CA",earthquake,0.91,31.61,0.239,11,reviewed,ci,ci
+1954-07-19T20:01:55.200Z,31.6258333,-115.7726667,6,4.79,ml,9,341,1.299,0.26,ci,ci3300024,2017-02-07T03:55:05.658Z,"76km E of Maneadero, B.C., MX",earthquake,9.74,31.61,0.12,9,reviewed,ci,ci
+1954-07-20T00:11:38.000Z,38.2,-116.4,,5,ml,,,,,ushis,ushis1962,2021-05-17T23:02:06.702Z,"74 km E of Tonopah, Nevada",earthquake,,,,,reviewed,ushis,brk
+1954-07-20T22:47:12.510Z,35.3713333,-118.4953333,6,3.22,ml,12,92,0.2913,0.6,ci,ci3300026,2016-01-28T18:23:03.800Z,"24km S of Bodfish, CA",earthquake,1.05,31.61,0.154,11,reviewed,ci,ci
+1954-07-22T10:14:15.800Z,35.3513333,-118.5408333,6,2.62,ml,12,71,0.3155,0.49,ci,ci3300027,2016-01-28T18:00:05.720Z,"26km NNW of Tehachapi, CA",earthquake,0.9,31.61,0.189,11,reviewed,ci,ci
+1954-07-22T11:29:33.200Z,35.3455,-118.5071667,6,3.14,ml,13,88,0.3177,0.61,ci,ci3300028,2016-01-28T18:09:13.590Z,"24km NNW of Tehachapi, CA",earthquake,0.81,31.61,0.206,11,reviewed,ci,ci
+1954-07-22T14:54:54.940Z,34.403,-116.4926667,6,3.01,ml,8,229,0.838,0.56,ci,ci3300029,2016-01-28T18:18:10.600Z,"33km N of Yucca Valley, CA",earthquake,2.17,31.61,0.085,8,reviewed,ci,ci
+1954-07-22T18:17:18.180Z,35.2976667,-118.58,6,3.06,ml,11,110,0.3744,0.56,ci,ci3300030,2016-01-28T18:18:40.520Z,"22km NNW of Tehachapi, CA",earthquake,1.05,31.61,0.088,8,reviewed,ci,ci
+1954-07-22T23:53:02.900Z,34.1973333,-117.3278333,7.68,2.81,ml,7,169,0.2071,0.31,ci,ci3300031,2016-01-28T18:08:47.430Z,"5km NNE of Muscoy, CA",earthquake,0.89,1.75,0.176,5,reviewed,ci,ci
+1954-07-23T03:07:43.640Z,33.9941667,-117.5756667,1.66,2.78,ml,8,139,0.1663,0.28,ci,ci3300032,2016-01-28T18:22:35.150Z,"6km W of Mira Loma, CA",earthquake,0.64,1.03,0.407,5,reviewed,ci,ci
+1954-07-23T11:15:15.830Z,35.1055,-118.8445,1.62,3.14,ml,12,78,0.2379,0.58,ci,ci3300033,2016-01-28T18:22:35.660Z,"12km S of Arvin, CA",earthquake,1.37,3.3,0.06,9,reviewed,ci,ci
+1954-07-23T11:28:50.020Z,35.0898333,-118.8395,1.35,3.31,ml,13,77,0.2234,0.58,ci,ci3300034,2016-01-28T18:13:38.710Z,"13km S of Arvin, CA",earthquake,1.07,2.85,0.11,9,reviewed,ci,ci
+1954-07-23T11:57:19.420Z,35.1025,-118.8715,0.06,2.45,mh,5,134,0.2317,0.61,ci,ci3300035,2016-01-28T18:08:47.870Z,"12km SSW of Arvin, CA",earthquake,2.97,8.07,0.195,10,reviewed,ci,ci
+1954-07-24T00:10:41.460Z,34.2263333,-118.5938333,6,3.34,ml,13,151,0.3589,0.44,ci,ci3300036,2016-01-28T18:23:04.320Z,"3km NNE of Canoga Park, CA",earthquake,1.69,31.61,0.197,11,reviewed,ci,ci
+1954-07-25T21:30:08.020Z,35.1168333,-117.2531667,6,2.73,ml,7,190,0.7519,0.64,ci,ci3300037,2016-01-28T18:04:28.280Z,"32km NW of Barstow, CA",earthquake,2.41,31.61,0.137,5,reviewed,ci,ci
+1954-07-26T12:16:50.840Z,35.2705,-118.5671667,6,2.88,ml,9,87,0.4828,0.41,ci,ci3300038,2016-01-28T17:55:22.520Z,"19km NW of Tehachapi, CA",earthquake,0.7,31.61,0.078,8,reviewed,ci,ci
+1954-07-26T15:05:36.710Z,34.274,-116.4291667,6,3,ml,5,293,0.3988,0.31,ci,ci3300039,2016-01-28T17:55:22.960Z,"18km N of Yucca Valley, CA",earthquake,1.76,31.61,0.028,5,reviewed,ci,ci
+1954-07-28T18:52:36.010Z,33.1808333,-116.0771667,6,3.15,ml,4,278,0.6803,0.4,ci,ci3300040,2016-01-28T18:13:39.240Z,"7km NE of Ocotillo Wells, CA",earthquake,2.27,31.61,0.157,5,reviewed,ci,ci
+1954-07-30T02:00:10.000Z,39.42,-118.53,,5.1,ml,,,,,ushis,ushis1963,2018-06-04T20:43:44.000Z,"16 km E of Fallon Station, Nevada",earthquake,,,,,reviewed,ushis,brk
+1954-07-31T17:24:14.000Z,39.42,-118.53,,4.5,ml,,,,,ushis,ushis1964,2018-06-04T20:43:44.000Z,"16 km E of Fallon Station, Nevada",earthquake,,,,,reviewed,ushis,brk
+1954-08-01T14:15:47.460Z,35.3475,-118.539,6,3.01,ml,13,86,0.319,0.67,ci,ci3298066,2016-01-28T18:00:06.210Z,"25km NNW of Tehachapi, CA",earthquake,1.04,31.61,0.093,9,reviewed,ci,ci
+1954-08-02T10:18:53.000Z,39.42,-118.53,,5.4,ml,,,,,ushis,ushis1965,2018-06-04T20:43:44.000Z,"16 km E of Fallon Station, Nevada",earthquake,,,,,reviewed,ushis,brk
+1954-08-03T21:24:54.000Z,39.42,-118.53,,4.7,ml,,,,,ushis,ushis1966,2018-06-04T20:43:44.000Z,"16 km E of Fallon Station, Nevada",earthquake,,,,,reviewed,ushis,brk
+1954-08-04T02:56:12.250Z,32.2385,-118.5905,6,3.22,ml,5,296,1.68,0.53,ci,ci3298067,2016-01-28T18:22:36.180Z,"69km SSW of San Clemente Is. (SE tip), CA",earthquake,3.5,31.61,0.01,3,reviewed,ci,ci
+1954-08-05T05:03:08.000Z,39.42,-118.53,,4.7,ml,,,,,ushis,ushis1967,2018-06-04T20:43:44.000Z,"16 km E of Fallon Station, Nevada",earthquake,,,,,reviewed,ushis,brk
+1954-08-05T10:28:45.990Z,35.5246667,-118.8181667,1,2.99,ml,12,98,0.1762,0.48,ci,ci3298069,2016-01-28T18:22:36.720Z,"22km ENE of Oildale, CA",earthquake,0.86,31.61,0.094,8,reviewed,ci,ci
+1954-08-05T21:26:43.230Z,35.3831667,-118.5435,6,2.8,ml,9,103,0.2847,0.55,ci,ci3298070,2016-01-28T18:27:46.150Z,"23km SSW of Bodfish, CA",earthquake,1.04,31.61,0.122,8,reviewed,ci,ci
+1954-08-06T11:59:42.390Z,35.3636667,-118.5656667,6,2.9,ml,7,105,0.3077,0.62,ci,ci3298072,2016-01-28T18:09:14.120Z,"26km SSW of Bodfish, CA",earthquake,2.17,31.61,,1,reviewed,ci,ci
+1954-08-07T12:49:15.820Z,35.0266667,-118.8615,6,2.93,ml,9,130,0.672,0.52,ci,ci3298073,2016-01-28T18:04:49.480Z,"11km NE of Grapevine, CA",earthquake,1.07,31.61,0.096,10,reviewed,ci,ci
+1954-08-07T22:33:09.060Z,35.8553333,-117.735,0,3.4,ml,11,127,0.1185,0.79,ci,ci3298074,2016-01-28T17:59:39.250Z,"18km ESE of Little Lake, CA",earthquake,3,4.31,0.192,9,reviewed,ci,ci
+1954-08-09T11:44:38.620Z,32.471,-115.4058333,6,3.19,mh,3,317,1.089,0.43,ci,ci3298075,2016-01-28T18:04:28.770Z,"12km SSW of Puebla, B.C., MX",earthquake,3.66,31.61,0.123,10,reviewed,ci,ci
+1954-08-09T14:49:55.760Z,35.2681667,-118.5551667,6,3.28,ml,12,102,0.3993,0.49,ci,ci3298076,2016-01-28T18:08:48.360Z,"18km NNW of Tehachapi, CA",earthquake,0.9,31.61,0.086,11,reviewed,ci,ci
+1954-08-09T14:56:50.530Z,35.2943333,-118.5696667,6,2.78,ml,7,119,0.3758,0.38,ci,ci3298077,2016-01-28T17:59:39.780Z,"21km NNW of Tehachapi, CA",earthquake,0.87,31.61,0.396,8,reviewed,ci,ci
+1954-08-09T15:00:42.460Z,35.292,-118.5901667,6,2.86,ml,10,122,0.3819,0.56,ci,ci3298078,2016-01-28T18:18:11.090Z,"22km NW of Tehachapi, CA",earthquake,1.32,31.61,0.147,10,reviewed,ci,ci
+1954-08-11T07:31:45.710Z,33.975,-116.6528333,6,2.94,ml,7,219,0.3406,0.33,ci,ci3298079,2016-01-28T18:23:04.830Z,"10km SW of Morongo Valley, CA",earthquake,1.57,31.61,0.07,5,reviewed,ci,ci
+1954-08-13T13:36:43.040Z,34.2558333,-120.515,6,3.17,ml,10,285,0.6872,0.47,ci,ci3298080,2016-01-28T18:18:11.580Z,"29km NNW of San Miguel Is., CA",earthquake,2.28,31.61,0.16,6,reviewed,ci,ci
+1954-08-13T13:44:27.660Z,34.2681667,-120.483,6,3.27,ml,11,284,0.6584,0.59,ci,ci3298081,2016-01-28T18:22:37.250Z,"29km NNW of San Miguel Is., CA",earthquake,2.42,31.61,0.217,5,reviewed,ci,ci
+1954-08-17T20:25:56.890Z,35.13,-118.5883333,6,2.71,ml,7,180,0.6059,0.69,ci,ci3298082,2016-01-28T18:22:37.780Z,"13km W of Tehachapi, CA",earthquake,2.17,31.61,0.208,10,reviewed,ci,ci
+1954-08-19T11:46:11.020Z,34.6105,-120.2118333,6,2.99,ml,8,270,0.4438,0.7,ci,ci3298085,2016-01-28T17:59:40.280Z,"2km W of Buellton, CA",earthquake,5.56,31.61,0.196,9,reviewed,ci,ci
+1954-08-19T11:54:07.470Z,35.105,-119.06,0.06,2.98,ml,9,142,0.2674,0.54,ci,ci3298086,2016-01-28T18:13:39.730Z,"22km NNW of Grapevine, CA",earthquake,1.19,2.31,0.16,4,reviewed,ci,ci
+1954-08-20T08:00:45.140Z,37.7651667,-118.3338333,6,4.27,ml,4,323,0.7145,0.53,ci,ci3298087,2016-01-28T18:22:38.350Z,"43km N of Dixon Lane-Meadow Creek, CA",earthquake,7.81,31.61,0.15,10,reviewed,ci,ci
+1954-08-20T11:06:31.120Z,37.6523333,-118.3123333,6,3.18,ml,3,344,0.6006,0.79,ci,ci3298088,2016-01-28T17:59:40.770Z,"31km NNE of Dixon Lane-Meadow Creek, CA",earthquake,11.49,31.61,0.137,4,reviewed,ci,ci
+1954-08-20T21:14:07.490Z,33.6286667,-118.0558333,6,2.47,ml,5,57,0.5272,0.58,ci,ci3298089,2016-01-28T17:55:23.370Z,"9km SW of Huntington Beach, CA",earthquake,2.87,31.61,0.241,4,reviewed,ci,ci
+1954-08-21T12:16:19.250Z,35.3275,-118.575,6,2.83,ml,10,111,0.3445,0.55,ci,ci3298090,2016-01-28T18:00:06.700Z,"24km NNW of Tehachapi, CA",earthquake,1.24,31.61,0.187,5,reviewed,ci,ci
+1954-08-22T08:34:38.280Z,34.4106667,-120.891,6,3.61,ml,7,308,0.9726,0.69,ci,ci3298421,2016-01-28T18:04:29.300Z,"47km WSW of Lompoc, CA",earthquake,5.42,31.61,0.157,10,reviewed,ci,ci
+1954-08-22T12:36:03.700Z,34.3183333,-121.0001667,6,3.72,ml,9,292,1.07,0.36,ci,ci3298422,2016-01-28T18:04:29.880Z,"61km SW of Lompoc, CA",earthquake,2.85,31.61,0.092,10,reviewed,ci,ci
+1954-08-22T13:51:06.610Z,35.3638333,-118.8315,6,3,ml,9,107,0.4172,0.67,ci,ci3298423,2016-01-28T18:04:30.410Z,"14km NNE of Lamont, CA",earthquake,1.25,31.61,0.133,9,reviewed,ci,ci
+1954-08-23T19:47:13.850Z,35.2811667,-118.5796667,6,3.2,ml,9,120,0.3904,0.53,ci,ci3298424,2016-01-28T17:55:23.870Z,"20km NW of Tehachapi, CA",earthquake,1.15,31.61,0.095,11,reviewed,ci,ci
+1954-08-24T05:51:35.160Z,39.378,-118.516,15,6.5,mw,,,,,iscgem,iscgem890996,2022-04-26T17:46:26.837Z,"17 km ESE of Fallon Station, Nevada",earthquake,,2.2,0.3,,reviewed,iscgem,iscgem
+1954-08-24T05:57:46.000Z,39.58,-118.45,,5.2,ml,,,,,ushis,ushis1970,2018-06-04T20:43:44.000Z,"29 km NE of Fallon Station, Nevada",earthquake,,,,,reviewed,ushis,brk
+1954-08-25T02:17:13.000Z,39.58,-118.45,,4.8,ml,,,,,ushis,ushis1971,2018-06-04T20:43:44.000Z,"29 km NE of Fallon Station, Nevada",earthquake,,,,,reviewed,ushis,brk
+1954-08-25T11:46:25.700Z,33.2086667,-119.0245,6,3.46,ml,9,232,1.177,0.55,ci,ci3298425,2016-01-28T18:18:12.080Z,"30km S of Santa Barbara Is., CA",earthquake,2.45,31.61,0.125,12,reviewed,ci,ci
+1954-08-25T22:21:10.000Z,39.58,-118.45,,4.7,ml,,,,,ushis,ushis1972,2018-06-04T20:43:44.000Z,"29 km NE of Fallon Station, Nevada",earthquake,,,,,reviewed,ushis,brk
+1954-08-26T12:56:15.000Z,39.58,-118.45,,4.6,ml,,,,,ushis,ushis1973,2018-06-04T20:43:44.000Z,"29 km NE of Fallon Station, Nevada",earthquake,,,,,reviewed,ushis,brk
+1954-08-26T13:48:01.610Z,33.87,-119.5406667,6,4.76,ml,12,231,0.5874,0.47,ci,ci3298426,2018-06-04T20:43:44.000Z,"18km S of Santa Cruz Is. (E end), CA",earthquake,2.85,31.61,0.174,10,reviewed,ci,ci
+1954-08-27T16:37:57.890Z,35.0538333,-119.0798333,2.85,2.72,ml,9,87,0.2342,0.47,ci,ci3298429,2016-01-28T18:22:38.900Z,"18km NW of Grapevine, CA",earthquake,0.91,2.05,0.067,10,reviewed,ci,ci
+1954-08-29T03:41:06.000Z,39.58,-118.45,,4.7,ml,,,,,ushis,ushis1975,2018-06-04T20:43:44.000Z,"29 km NE of Fallon Station, Nevada",earthquake,,,,,reviewed,ushis,brk
+1954-08-29T03:58:05.000Z,39.58,-118.45,,4.8,ml,,,,,ushis,ushis1976,2018-06-04T20:43:44.000Z,"29 km NE of Fallon Station, Nevada",earthquake,,,,,reviewed,ushis,brk
+1954-08-29T12:48:11.600Z,34.0128333,-117.745,5.04,2.09,ml,6,147,0.166,0.23,ci,ci3298430,2016-01-28T17:55:24.390Z,"2km NNE of Chino Hills, CA",earthquake,0.87,1.71,0.146,3,reviewed,ci,ci
+1954-08-29T22:50:05.680Z,34.1315,-116.1015,6,3.16,ml,6,285,1.002,0.53,ci,ci3298431,2016-01-28T18:08:48.910Z,"3km WSW of Twentynine Palms, CA",earthquake,3.06,31.61,0.03,3,reviewed,ci,ci
+1954-08-30T22:34:01.710Z,32.8295,-117.8173333,6,2.99,ml,5,250,0.9568,0.37,ci,ci3298435,2016-01-28T18:04:31.050Z,"49km E of San Clemente Is. (SE tip), CA",earthquake,2.8,31.61,0.077,6,reviewed,ci,ci
+1954-08-31T22:20:36.890Z,39.813,-118.465,15,5.8,mw,,,,,iscgem,iscgem891016,2022-04-26T17:46:31.642Z,"40 km S of Lovelock, Nevada",earthquake,,25,0.3,,reviewed,iscgem,iscgem
+1954-09-01T09:40:46.310Z,35.0586667,-119.0233333,0.47,3.06,ml,10,95,0.2123,0.49,ci,ci3298436,2016-01-28T17:59:41.800Z,"15km NNW of Grapevine, CA",earthquake,0.83,2.05,0.108,11,reviewed,ci,ci
+1954-09-01T13:45:34.750Z,35.101,-118.7886667,1,2.76,ml,8,114,0.2466,0.54,ci,ci3298437,2016-01-28T18:13:40.270Z,"13km SSE of Arvin, CA",earthquake,0.98,31.61,0.125,9,reviewed,ci,ci
+1954-09-01T17:59:47.440Z,33.1473333,-116.0061667,6,2.89,mh,4,272,0.7287,0.05,ci,ci3298438,2016-01-28T18:22:39.410Z,"12km E of Ocotillo Wells, CA",earthquake,0.98,31.61,0.079,9,reviewed,ci,ci
+1954-09-02T03:21:41.790Z,36.223,-120.4373333,6,3.35,ml,6,321,1.056,0.58,ci,ci3298439,2016-01-28T18:13:40.830Z,"12km NW of Coalinga, CA",earthquake,4.98,31.61,0.035,4,reviewed,ci,ci
+1954-09-02T16:48:16.100Z,34.0155,-116.6421667,6,2.92,ml,6,261,0.6096,0.46,ci,ci3298440,2016-01-28T18:04:31.540Z,"7km WSW of Morongo Valley, CA",earthquake,3.32,31.61,0.051,4,reviewed,ci,ci
+1954-09-03T04:11:21.680Z,35.3368333,-118.5483333,6,2.9,ml,11,112,0.3308,0.51,ci,ci3298441,2016-01-28T18:23:05.360Z,"24km NNW of Tehachapi, CA",earthquake,1.15,31.61,0.188,10,reviewed,ci,ci
+1954-09-03T07:12:10.770Z,34.2615,-118.3415,4.6,2.26,mh,6,228,0.1807,0.42,ci,ci3298445,2016-01-28T18:18:12.570Z,"2km ESE of Lake View Terrace, CA",earthquake,3.92,2.41,0.093,11,reviewed,ci,ci
+1954-09-03T14:34:14.660Z,35.041,-118.7998333,0.01,2.75,ml,7,113,0.1881,0.34,ci,ci3298446,2016-01-28T18:18:13.070Z,"16km NE of Grapevine, CA",earthquake,0.59,1.78,0.146,5,reviewed,ci,ci
+1954-09-03T16:14:17.260Z,33.8523333,-118.2456667,6,2.78,ml,7,224,0.3018,0.41,ci,ci3298447,2016-01-28T18:27:46.640Z,"4km NE of Carson, CA",earthquake,1.91,31.61,0.157,4,reviewed,ci,ci
+1954-09-04T21:24:53.140Z,35.3841667,-118.5241667,6,3.02,ml,10,114,0.281,0.43,ci,ci3298448,2016-01-28T17:59:42.390Z,"23km S of Bodfish, CA",earthquake,1.07,31.61,0.115,11,reviewed,ci,ci
+1954-09-09T09:21:05.000Z,39.58,-118.45,,4.9,ml,,,,,ushis,ushis1979,2018-06-04T20:43:44.000Z,"29 km NE of Fallon Station, Nevada",earthquake,,,,,reviewed,ushis,brk
+1954-09-10T12:11:11.910Z,31.4135,-115.8385,6,4.02,ml,6,342,2.12,0.8,ci,ci3298449,2016-01-28T18:13:41.290Z,"77km ESE of Maneadero, B.C., MX",earthquake,22.49,31.61,0.136,5,reviewed,ci,ci
+1954-09-10T21:33:12.320Z,34.0388333,-117.2443333,14.62,2.98,ml,6,127,0.1179,0.27,ci,ci3298450,2016-01-28T18:08:49.400Z,"2km SE of Loma Linda, CA",earthquake,0.64,0.81,0.278,5,reviewed,ci,ci
+1954-09-12T23:20:40.200Z,35.2235,-118.6481667,6,2.94,ml,10,141,0.4075,0.57,ci,ci3298451,2016-01-28T17:55:24.910Z,"16km E of Arvin, CA",earthquake,1.15,31.61,0.08,11,reviewed,ci,ci
+1954-09-13T08:23:34.480Z,35.0113333,-119.1241667,9.17,3.37,ml,10,84,0.2309,0.48,ci,ci3298452,2016-01-28T18:18:13.600Z,"18km N of Pine Mountain Club, CA",earthquake,0.8,1.66,0.107,11,reviewed,ci,ci
+1954-09-16T14:08:31.900Z,35.0631667,-118.992,0.19,3.56,ml,10,90,0.2055,0.66,ci,ci3298453,2016-01-28T18:18:14.090Z,"14km NNW of Grapevine, CA",earthquake,1.33,2.46,0.25,8,reviewed,ci,ci
+1954-09-16T16:51:36.200Z,35.3003333,-118.616,6,2.89,ml,8,109,0.4401,0.48,ci,ci3298455,2016-01-28T17:55:25.410Z,"22km ENE of Arvin, CA",earthquake,1.14,31.61,0.135,9,reviewed,ci,ci
+1954-09-19T17:13:39.950Z,32.9911667,-118.81,6,2.71,mh,4,325,1.272,0.53,ci,ci3298457,2016-01-28T18:18:14.580Z,"20km WSW of San Clemente Is. (NW tip), CA",earthquake,7.11,31.61,0.1,10,reviewed,ci,ci
+1954-09-20T07:46:11.210Z,35.3755,-118.5473333,6,3.2,ml,11,112,0.4043,0.68,ci,ci3298458,2016-01-28T18:13:41.780Z,"24km SSW of Bodfish, CA",earthquake,1.32,31.61,0.03,11,reviewed,ci,ci
+1954-09-21T19:05:22.140Z,35.0826667,-118.8448333,0.24,2.91,ml,7,131,0.2155,0.57,ci,ci3298459,2016-01-28T18:04:32.040Z,"14km S of Arvin, CA",earthquake,1.58,3.35,0.101,10,reviewed,ci,ci
+1954-09-22T01:05:18.500Z,33.9895,-118.2531667,5.67,2.41,ml,6,211,0.1725,0.42,ci,ci3298460,2016-01-28T18:04:32.530Z,"3km NNW of Florence-Graham, CA",earthquake,1.79,3.06,0.316,4,reviewed,ci,ci
+1954-09-22T07:01:56.220Z,37.6656667,-118.5013333,6,3.81,ml,4,316,0.6475,0.6,ci,ci3298461,2016-01-28T17:55:25.940Z,"32km NNW of Dixon Lane-Meadow Creek, CA",earthquake,5.56,31.61,0.185,11,reviewed,ci,ci
+1954-09-22T22:37:43.780Z,33.4845,-116.5883333,6.47,2.85,ml,7,205,0.264,0.33,ci,ci3298462,2016-01-28T17:55:26.430Z,"11km SE of Anza, CA",earthquake,1.31,1.48,0.244,5,reviewed,ci,ci
+1954-09-24T14:58:27.000Z,33.1646667,-117.9663333,6,2.88,ml,7,267,0.9438,0.52,ci,ci3298463,2016-01-28T17:55:26.870Z,"39km ESE of Avalon, CA",earthquake,2.29,31.61,0.134,5,reviewed,ci,ci
+1954-09-25T07:18:30.020Z,35.229,-118.6298333,6,2.86,ml,9,110,0.42,0.46,ci,ci3298464,2016-01-28T18:13:42.260Z,"18km E of Arvin, CA",earthquake,1.03,31.61,0.04,8,reviewed,ci,ci
+1954-09-26T15:39:01.570Z,35.3633333,-118.5346667,6,3.45,ml,11,98,0.4202,0.65,ci,ci3298465,2016-01-28T18:22:39.950Z,"25km S of Bodfish, CA",earthquake,1.38,31.61,0.089,10,reviewed,ci,ci
+1954-09-26T15:44:24.500Z,35.3621667,-118.5315,6,3.35,ml,12,98,0.4227,0.51,ci,ci3298466,2016-01-28T17:55:27.390Z,"25km S of Bodfish, CA",earthquake,0.95,31.61,0.1,10,reviewed,ci,ci
+1954-09-27T13:14:08.950Z,35.059,-118.9745,4.4,2.81,ml,6,144,0.1968,0.32,ci,ci3298467,2016-01-28T18:13:42.770Z,"14km NNW of Grapevine, CA",earthquake,0.78,2.47,0.109,9,reviewed,ci,ci
+1954-09-27T16:31:05.380Z,33.8381667,-118.3183333,6,2.54,mh,6,60,0.3328,0.5,ci,ci3298468,2016-01-28T18:04:49.970Z,"2km E of Torrance, CA",earthquake,2.26,31.61,0.282,9,reviewed,ci,ci
+1954-09-28T08:00:34.770Z,35.4096667,-118.548,6,2.78,ml,4,155,0.3772,0.42,ci,ci3298469,2016-01-28T18:18:15.070Z,"20km SSW of Bodfish, CA",earthquake,1.44,31.61,0.039,6,reviewed,ci,ci
+1954-09-30T07:46:31.420Z,32.0276667,-116.1138333,6,3.64,ml,4,347,0.804,0.26,ci,ci3298470,2016-01-28T18:04:33.020Z,"51km ENE of Ensenada, B.C., MX",earthquake,6.12,31.61,0.03,5,reviewed,ci,ci
+1954-10-01T02:52:02.630Z,32.978,-115.5846667,6,3.37,ml,3,309,0.9626,0.5,ci,ci3298471,2016-01-28T17:59:42.930Z,"5km W of Brawley, CA",earthquake,4.51,31.61,0.078,7,reviewed,ci,ci
+1954-10-01T20:12:28.830Z,32.8965,-115.4766667,6,3.23,ml,3,315,1.03,0.61,ci,ci3298472,2016-01-28T18:13:43.260Z,"10km ENE of Imperial, CA",earthquake,4.98,31.61,0.14,4,reviewed,ci,ci
+1954-10-03T16:42:21.050Z,35.0708333,-118.8095,6,2.85,ml,5,139,0.6284,0.51,ci,ci3298473,2016-01-28T18:22:40.520Z,"16km S of Arvin, CA",earthquake,1.92,31.61,0.065,4,reviewed,ci,ci
+1954-10-04T00:09:14.970Z,35.1588333,-118.685,6,2.81,ml,6,156,0.3367,0.44,ci,ci3298474,2016-01-28T18:23:05.860Z,"14km ESE of Arvin, CA",earthquake,1.22,31.61,0.051,6,reviewed,ci,ci
+1954-10-05T02:38:07.960Z,35.3086667,-118.604,6,3.85,ml,9,109,0.4369,0.53,ci,ci3298476,2016-01-28T18:13:43.760Z,"23km ENE of Arvin, CA",earthquake,1.05,31.61,0.146,11,reviewed,ci,ci
+1954-10-05T02:40:17.880Z,35.3555,-118.722,6,2.84,ml,6,102,0.3579,0.3,ci,ci3298477,2016-01-28T17:55:48.850Z,"19km NNE of Arvin, CA",earthquake,1.66,31.61,0.364,6,reviewed,ci,ci
+1954-10-08T08:25:47.420Z,35.2046667,-118.5888333,6,3.01,ml,10,111,0.5364,0.42,ci,ci3298478,2016-01-28T17:59:43.430Z,"15km WNW of Tehachapi, CA",earthquake,0.74,31.61,0.057,10,reviewed,ci,ci
+1954-10-09T14:01:38.760Z,31.9711667,-117.9635,6,3.29,mh,7,281,1.302,0.6,ci,ci3298479,2016-01-28T18:22:41.040Z,"96km WSW of Rosarito, B.C., MX",earthquake,5.59,31.61,0.407,12,reviewed,ci,ci
+1954-10-09T14:57:15.420Z,33.868,-116.3203333,6,2.63,ml,6,270,0.6841,0.48,ci,ci3298480,2016-01-28T18:13:44.260Z,"8km NE of Thousand Palms, CA",earthquake,2.35,31.61,0.214,7,reviewed,ci,ci
+1954-10-13T02:20:25.740Z,34.3211667,-116.152,6,3.05,ml,7,288,0.6319,0.66,ci,ci3298481,2016-01-28T18:04:33.520Z,"22km NNW of Twentynine Palms, CA",earthquake,3.4,31.61,0.111,4,reviewed,ci,ci
+1954-10-14T22:10:00.810Z,35.4158333,-118.4903333,6,3.45,ml,9,191,0.4045,0.37,ci,ci3298482,2016-01-28T18:18:16.030Z,"19km S of Bodfish, CA",earthquake,1.38,31.61,0.089,9,reviewed,ci,ci
+1954-10-16T08:05:17.020Z,32.023,-115.8815,6,3.99,ml,4,336,0.9365,0.28,ci,ci3298511,2016-01-28T18:13:44.750Z,"68km SSW of Progreso, B.C., MX",earthquake,3.8,31.61,0.206,9,reviewed,ci,ci
+1954-10-17T22:57:23.010Z,31.377,-116.923,15,6.36,mw,,,,,iscgem,iscgem891170,2022-04-26T17:47:25.639Z,"50 km SW of Rodolfo Sánchez Taboada, Mexico",earthquake,,4.1,0.31,,reviewed,iscgem,iscgem
+1954-10-19T11:50:16.460Z,35.2861667,-118.648,6,2.58,ml,11,105,0.4017,0.56,ci,ci3298514,2016-01-28T17:59:43.920Z,"18km ENE of Arvin, CA",earthquake,1.12,31.61,0.245,6,reviewed,ci,ci
+1954-10-21T02:45:51.820Z,34.0045,-117.167,14.69,3.46,ml,11,116,0.1735,0.2,ci,ci3298515,2016-01-28T18:27:22.550Z,"6km SSE of Redlands, CA",earthquake,0.69,0.65,0.196,7,reviewed,ci,ci
+1954-10-21T22:31:11.690Z,35.3938333,-118.4761667,6,2.84,ml,9,146,0.2684,0.54,ci,ci3298516,2016-01-28T18:27:47.220Z,"22km S of Bodfish, CA",earthquake,1.38,31.61,0.286,9,reviewed,ci,ci
+1954-10-24T03:11:34.210Z,31.6248333,-116.257,6,4.13,ml,7,339,1.109,0.53,ci,ci3298517,2016-01-28T17:55:27.920Z,"31km ESE of Maneadero, B.C., MX",earthquake,12.93,31.61,0.082,5,reviewed,ci,ci
+1954-10-24T04:11:09.770Z,31.6373333,-116.2685,6,4.22,ml,7,339,1.095,0.44,ci,ci3298518,2016-01-28T17:59:44.450Z,"30km ESE of Maneadero, B.C., MX",earthquake,11.7,31.61,0.038,6,reviewed,ci,ci
+1954-10-24T05:31:20.540Z,31.678,-116.2101667,6,3.87,ml,5,339,1.073,0.24,ci,ci3298519,2016-01-28T18:13:45.240Z,"34km E of Maneadero, B.C., MX",earthquake,9.05,31.61,0.131,5,reviewed,ci,ci
+1954-10-24T07:21:02.950Z,31.2195,-115.9105,6,3.8,ml,6,345,1.594,0.97,ci,ci3298520,2016-01-28T18:27:23.080Z,"83km SE of Maneadero, B.C., MX",earthquake,30,31.61,0.146,5,reviewed,ci,ci
+1954-10-24T09:44:10.030Z,31.6075,-116.1365,6,5.92,ml,8,340,,0.42,ci,ci3298521,2022-04-26T17:47:48.508Z,"42km ESE of Maneadero, B.C., MX",earthquake,7.5,31.61,0.093,6,reviewed,ci,ci
+1954-10-24T10:42:26.050Z,31.6123333,-116.203,6,4.33,ml,7,340,1.137,0.36,ci,ci3298527,2016-01-28T17:59:44.950Z,"36km ESE of Maneadero, B.C., MX",earthquake,8.72,31.61,0.044,7,reviewed,ci,ci
+1954-10-24T11:18:51.720Z,31.5241667,-116.266,6,3.91,ml,7,341,1.203,0.68,ci,ci3298528,2016-01-28T18:27:23.610Z,"36km SE of Maneadero, B.C., MX",earthquake,15.16,31.61,0.03,5,reviewed,ci,ci
+1954-10-24T11:21:05.700Z,31.7373333,-115.941,6,4.17,ml,5,350,1.126,0.67,ci,ci3298529,2016-01-28T17:55:28.400Z,"59km E of Maneadero, B.C., MX",earthquake,29.85,31.61,,1,reviewed,ci,ci
+1954-10-24T11:21:32.310Z,31.6001667,-116.2115,6,5.13,ml,5,340,1.145,0.31,ci,ci3298532,2017-02-07T03:17:35.878Z,"36km ESE of Maneadero, B.C., MX",earthquake,8.54,31.61,0.202,7,reviewed,ci,ci
+1954-10-24T11:30:12.180Z,31.7431667,-115.7398333,6,4.18,ml,5,342,1.224,0.06,ci,ci3298534,2016-01-28T18:22:41.570Z,"76km SW of Alberto Oviedo Mota, B.C., MX",earthquake,4.27,31.61,0.03,7,reviewed,ci,ci
+1954-10-24T14:06:10.970Z,31.6993333,-116.112,6,4.36,ml,7,340,1.087,0.36,ci,ci3298535,2016-01-28T18:18:17.550Z,"43km E of Maneadero, B.C., MX",earthquake,9.56,31.61,0.171,5,reviewed,ci,ci
+1954-10-24T18:11:39.710Z,31.5403333,-116.2341667,6,4.03,ml,7,340,1.196,0.79,ci,ci3298536,2016-01-28T18:18:18.080Z,"37km ESE of Maneadero, B.C., MX",earthquake,19.38,31.61,0.107,4,reviewed,ci,ci
+1954-10-24T20:59:51.430Z,31.4378333,-116.1063333,6,4.02,ml,5,341,2.015,0.07,ci,ci3298537,2016-01-28T18:18:18.610Z,"54km SE of Maneadero, B.C., MX",earthquake,4.5,31.61,0.06,4,reviewed,ci,ci
+1954-10-25T00:51:27.770Z,31.4935,-116.3648333,6,3.99,ml,7,340,1.211,0.8,ci,ci3298538,2016-01-28T18:13:46.230Z,"31km SE of Maneadero, B.C., MX",earthquake,17.05,31.61,0.082,7,reviewed,ci,ci
+1954-10-25T04:23:43.130Z,35.445,-118.5856667,0.03,3.62,ml,8,158,0.2356,0.41,ci,ci3298539,2016-01-28T18:22:42.070Z,"18km SSW of Bodfish, CA",earthquake,2.03,4.21,0.194,9,reviewed,ci,ci
+1954-10-25T06:30:59.020Z,31.5921667,-116.2726667,6,4.23,ml,6,340,,0.49,ci,ci3298540,2016-01-28T17:59:45.480Z,"31km ESE of Maneadero, B.C., MX",earthquake,12.26,31.61,0.048,7,reviewed,ci,ci
+1954-10-25T06:51:00.340Z,31.3676667,-116.7551667,6,3.63,ml,3,346,1.31,0.26,ci,ci3298541,2016-01-28T17:59:45.980Z,"43km SSW of Maneadero, B.C., MX",earthquake,11.26,31.61,0.125,5,reviewed,ci,ci
+1954-10-25T16:53:09.520Z,35.433,-118.5868333,0,3.12,ml,7,117,0.247,0.76,ci,ci3298542,2016-01-28T18:18:19.080Z,"19km SSW of Bodfish, CA",earthquake,2.48,5.09,0.048,7,reviewed,ci,ci
+1954-10-25T17:05:53.190Z,31.4895,-116.1943333,6,4.37,ml,9,341,1.254,0.58,ci,ci3298543,2016-01-28T18:27:24.100Z,"43km SE of Maneadero, B.C., MX",earthquake,14.23,31.61,0.128,7,reviewed,ci,ci
+1954-10-25T21:47:38.720Z,35.4023333,-118.5855,6.78,3.49,ml,9,113,0.2753,0.44,ci,ci3298544,2016-01-28T17:59:46.540Z,"22km SSW of Bodfish, CA",earthquake,2.16,6.42,0.076,7,reviewed,ci,ci
+1954-10-26T02:48:26.450Z,35.3676667,-118.5731667,6,3.6,ml,10,101,0.3054,0.56,ci,ci3298545,2016-01-28T18:00:07.200Z,"26km SSW of Bodfish, CA",earthquake,2.16,31.61,0.065,7,reviewed,ci,ci
+1954-10-26T05:59:31.830Z,33.7166667,-118.2105,10,2.13,mh,5,236,0.4319,0.49,ci,ci3298546,2016-01-28T17:59:47.040Z,"8km ESE of San Pedro, CA",earthquake,4.04,31.61,0.075,6,reviewed,ci,ci
+1954-10-26T08:28:28.270Z,33.725,-117.4823333,9.31,3.32,ml,7,161,0.2822,0.35,ci,ci3298547,2016-01-28T18:13:46.720Z,"12km NE of Trabuco Canyon, CA",earthquake,0.89,2.75,0.249,7,reviewed,ci,ci
+1954-10-26T10:18:42.250Z,35.4156667,-118.5371667,0.38,2.62,ml,10,102,0.2519,0.64,ci,ci3298548,2016-01-28T18:27:24.620Z,"20km SSW of Bodfish, CA",earthquake,1.55,5.12,0.07,6,reviewed,ci,ci
+1954-10-26T12:42:42.970Z,35.4115,-118.5726667,7.35,2.57,mh,9,111,0.2633,0.73,ci,ci3298549,2016-01-28T18:08:49.900Z,"21km SSW of Bodfish, CA",earthquake,3.64,8.47,0.241,14,reviewed,ci,ci
+1954-10-26T16:22:25.770Z,33.7085,-117.4883333,5.02,4.05,ml,9,162,0.2994,0.37,ci,ci3298674,2016-01-28T18:13:47.220Z,"10km ENE of Trabuco Canyon, CA",earthquake,0.95,2.17,0.096,7,reviewed,ci,ci
+1954-10-26T16:34:17.580Z,33.7365,-117.4888333,11.87,2.94,ml,7,161,0.2732,0.34,ci,ci3298551,2016-01-28T18:22:42.600Z,"12km NE of Trabuco Canyon, CA",earthquake,1.02,2.91,0.25,5,reviewed,ci,ci
+1954-10-28T01:12:25.630Z,35.1098333,-118.8428333,6,2.57,ml,8,104,0.6286,0.57,ci,ci3298552,2016-01-28T18:08:50.440Z,"11km S of Arvin, CA",earthquake,1.25,31.61,0.134,8,reviewed,ci,ci
+1954-10-30T02:02:44.780Z,33.9995,-115.6406667,6,4.49,ml,9,247,1.08,0.67,ci,ci3298553,2018-06-04T20:43:44.000Z,"39km NW of Desert Center, CA",earthquake,3.51,31.61,0.158,9,reviewed,ci,ci
+1954-11-01T06:42:38.750Z,37.103,-120.5528333,6,3.82,ml,12,285,1.858,0.84,ci,ci3298554,2016-01-28T18:08:51.420Z,"15km NNE of Dos Palos, CA",earthquake,5.09,31.61,0.235,9,reviewed,ci,ci
+1954-11-06T13:51:34.480Z,35.373,-118.4526667,6,2.98,ml,11,103,0.2897,0.78,ci,ci3298555,2016-01-28T18:27:25.130Z,"24km S of Bodfish, CA",earthquake,1.5,31.61,0.159,7,reviewed,ci,ci
+1954-11-07T08:39:30.590Z,33.7938333,-118.3268333,6,3.04,ml,8,220,0.3766,0.54,ci,ci3298556,2016-01-28T18:27:25.630Z,"1km W of Lomita, CA",earthquake,1.87,31.61,0.184,6,reviewed,ci,ci
+1954-11-07T10:11:29.620Z,35.1023333,-119.0315,6,2.81,ml,11,82,0.6156,0.64,ci,ci3298557,2016-01-28T18:22:43.090Z,"20km NNW of Grapevine, CA",earthquake,1.59,31.61,0.1,5,reviewed,ci,ci
+1954-11-08T01:46:55.780Z,33.7441667,-118.3096667,6,2.48,ml,8,221,0.4194,0.38,ci,ci3298558,2016-01-28T18:27:26.190Z,"2km WNW of San Pedro, CA",earthquake,1.65,31.61,0.306,4,reviewed,ci,ci
+1954-11-10T04:51:46.600Z,33.6675,-120.2035,6,3.71,ml,10,265,0.8715,0.46,ci,ci3298559,2016-01-28T17:55:28.870Z,"32km SSW of Santa Rosa Is., CA",earthquake,1.95,31.61,0.133,8,reviewed,ci,ci
+1954-11-10T18:07:21.000Z,39.067,-123.033,,4.4,ml,,,,,ushis,ushis1982,2018-06-04T20:43:44.000Z,"10 km WNW of Lakeport, California",earthquake,,,,,reviewed,ushis,brk
+1954-11-11T11:22:35.310Z,34.0463333,-118.1966667,3.52,2,mh,3,277,0.104,0.52,ci,ci3298560,2016-01-28T18:27:26.680Z,"3km WNW of East Los Angeles, CA",earthquake,14.17,21.34,0.035,6,reviewed,ci,ci
+1954-11-12T08:16:46.630Z,31.9831667,-115.6563333,6,3.76,ml,4,334,,0.57,ci,ci3298561,2016-01-28T17:55:29.370Z,"53km WSW of Alberto Oviedo Mota, B.C., MX",earthquake,9.85,31.61,0.394,5,reviewed,ci,ci
+1954-11-12T12:26:53.750Z,31.9343333,-116.3126667,6,6.09,ml,9,325,,0.31,ci,ci3298562,2022-04-26T17:48:05.215Z,"30km ENE of Ensenada, B.C., MX",earthquake,9.83,31.61,0.223,5,reviewed,ci,ci
+1954-11-12T12:34:56.860Z,31.7195,-116.2298333,6,4.7,ml,5,339,1.029,0.79,ci,ci3298564,2017-02-07T03:24:49.545Z,"32km E of Maneadero, B.C., MX",earthquake,22.96,31.61,0.081,9,reviewed,ci,ci
+1954-11-12T13:07:06.240Z,31.619,-116.155,6,3.99,ml,6,340,1.145,0.24,ci,ci3298568,2016-01-28T18:18:19.600Z,"40km ESE of Maneadero, B.C., MX",earthquake,6.9,31.61,0.25,9,reviewed,ci,ci
+1954-11-12T13:10:21.990Z,31.664,-116.2561667,6,3.91,ml,4,339,1.073,0.35,ci,ci3298571,2016-01-28T17:59:47.580Z,"30km E of Maneadero, B.C., MX",earthquake,10.31,31.61,0.125,8,reviewed,ci,ci
+1954-11-12T13:16:26.670Z,31.6258333,-116.1816667,6,4.38,ml,6,339,1.13,0.29,ci,ci3298584,2016-01-28T18:18:20.090Z,"38km ESE of Maneadero, B.C., MX",earthquake,7.22,31.61,0.025,3,reviewed,ci,ci
+1954-11-12T13:16:49.500Z,31.6,-116.2,6,4.8,ml,4,343,1.149,5.5,ci,ci3298585,2017-02-07T03:22:11.314Z,"37km ESE of Maneadero, B.C., MX",earthquake,99,31.61,0.072,9,reviewed,ci,ci
+1954-11-12T13:45:06.300Z,32.0176667,-115.5623333,6,4.07,ml,3,338,1.148,0.16,ci,ci3298586,2016-01-28T18:08:51.920Z,"44km WSW of Alberto Oviedo Mota, B.C., MX",earthquake,9.86,31.61,0.038,5,reviewed,ci,ci
+1954-11-12T13:56:44.490Z,31.6238333,-116.2835,6,4.05,ml,5,344,1.104,0.54,ci,ci3298587,2016-01-28T18:04:35.010Z,"29km ESE of Maneadero, B.C., MX",earthquake,15.71,31.61,0.055,9,reviewed,ci,ci
+1954-11-12T14:33:19.090Z,31.652,-116.1755,6,3.96,ml,4,340,1.108,0.7,ci,ci3298588,2016-01-28T18:08:52.440Z,"38km E of Maneadero, B.C., MX",earthquake,14.81,31.61,0.209,8,reviewed,ci,ci
+1954-11-12T14:34:53.240Z,31.662,-116.3248333,6,4.21,ml,6,339,1.057,0.58,ci,ci3298589,2016-01-28T18:18:20.580Z,"24km ESE of Maneadero, B.C., MX",earthquake,11.78,31.61,0.071,6,reviewed,ci,ci
+1954-11-12T15:48:52.300Z,31.6543333,-116.2236667,6,4.56,ml,6,340,1.091,0.81,ci,ci3298590,2017-02-07T03:47:57.246Z,"33km ESE of Maneadero, B.C., MX",earthquake,21.66,31.61,0.074,7,reviewed,ci,ci
+1954-11-12T16:17:15.340Z,30.8468333,-116.1708333,6,4.33,ml,4,353,1.877,1.16,ci,ci3298591,2016-01-28T17:59:48.100Z,"104km SSE of Maneadero, B.C., MX",earthquake,71.47,31.61,0.071,7,reviewed,ci,ci
+1954-11-12T17:24:56.980Z,31.6415,-116.243,6,4.48,ml,5,340,1.098,0.33,ci,ci3298592,2016-01-28T18:27:27.190Z,"32km ESE of Maneadero, B.C., MX",earthquake,9.33,31.61,0.012,8,reviewed,ci,ci
+1954-11-12T20:19:57.130Z,31.5938333,-116.2301667,6,4.62,ml,6,340,1.146,0.26,ci,ci3298593,2017-02-07T03:50:47.369Z,"35km ESE of Maneadero, B.C., MX",earthquake,6.82,31.61,0.039,8,reviewed,ci,ci
+1954-11-12T22:21:25.250Z,31.5931667,-116.1726667,6,4.4,ml,5,346,1.164,0.25,ci,ci3298594,2016-01-28T18:08:53.480Z,"40km ESE of Maneadero, B.C., MX",earthquake,9.66,31.61,0.083,8,reviewed,ci,ci
+1954-11-12T23:38:07.340Z,31.6666667,-116.2471667,6,3.86,ml,5,340,1.073,0.3,ci,ci3298595,2016-01-28T18:27:27.670Z,"31km E of Maneadero, B.C., MX",earthquake,8.59,31.61,0.15,8,reviewed,ci,ci
+1954-11-12T23:51:37.530Z,31.5615,-116.2746667,6,3.92,ml,5,344,1.165,0.53,ci,ci3298596,2016-01-28T18:22:44.080Z,"33km ESE of Maneadero, B.C., MX",earthquake,14.69,31.61,0.13,8,reviewed,ci,ci
+1954-11-13T02:55:01.790Z,35.0648333,-119.0396667,6,3.36,ml,7,90,0.6347,0.48,ci,ci3298597,2016-01-28T17:59:48.600Z,"17km NW of Grapevine, CA",earthquake,0.91,31.61,0.096,7,reviewed,ci,ci
+1954-11-13T10:19:04.950Z,32.1996667,-115.657,6,4.41,ml,4,338,0.983,1.07,ci,ci3298598,2016-01-28T18:27:28.170Z,"43km S of Progreso, B.C., MX",earthquake,15.45,31.61,0.053,10,reviewed,ci,ci
+1954-11-13T16:23:44.030Z,31.6103333,-116.1678333,6,4.27,ml,6,340,1.149,0.26,ci,ci3298599,2016-01-28T18:22:44.580Z,"40km ESE of Maneadero, B.C., MX",earthquake,6.96,31.61,0.078,6,reviewed,ci,ci
+1954-11-14T00:57:41.160Z,31.6841667,-116.2525,6,4.62,ml,4,345,,0.36,ci,ci3298600,2017-02-07T03:57:37.352Z,"30km E of Maneadero, B.C., MX",earthquake,13.61,31.61,0.043,10,reviewed,ci,ci
+1954-11-14T02:17:30.870Z,31.6833333,-116.1768333,6,4.02,ml,5,345,1.079,0.49,ci,ci3298601,2016-01-28T18:27:28.630Z,"37km E of Maneadero, B.C., MX",earthquake,15.3,31.61,0.129,8,reviewed,ci,ci
+1954-11-14T05:36:21.390Z,31.5608333,-116.1876667,6,5.16,ml,7,333,,0.28,ci,ci3298602,2017-02-07T03:29:30.744Z,"40km ESE of Maneadero, B.C., MX",earthquake,6.69,31.61,0.101,9,reviewed,ci,ci
+1954-11-14T14:10:04.990Z,31.622,-116.1623333,6,3.72,ml,6,345,1.14,0.42,ci,ci3298606,2016-01-28T18:27:29.120Z,"40km ESE of Maneadero, B.C., MX",earthquake,11.69,31.61,0.147,6,reviewed,ci,ci
+1954-11-14T16:04:36.400Z,31.3161667,-115.8511667,6,4.15,ml,4,348,2.205,0.77,ci,ci3298607,2016-01-28T18:22:45.110Z,"81km ESE of Maneadero, B.C., MX",earthquake,27.13,31.61,0.081,7,reviewed,ci,ci
+1954-11-14T23:05:38.690Z,31.633,-116.2288333,6,4.09,ml,6,340,1.11,0.37,ci,ci3298603,2016-01-28T18:04:36.140Z,"33km ESE of Maneadero, B.C., MX",earthquake,10.17,31.61,0.064,8,reviewed,ci,ci
+1954-11-17T07:23:57.310Z,36.4168333,-117.9061667,6,4.13,ml,8,284,,0.4,ci,ci3298609,2016-01-28T18:18:41.040Z,"17km NNE of Olancha, CA",earthquake,2.23,31.61,0.309,10,reviewed,ci,ci
+1954-11-17T11:55:18.660Z,31.6265,-116.3386667,6,4.73,ml,6,339,1.088,0.47,ci,ci3298610,2017-02-07T03:32:27.095Z,"24km ESE of Maneadero, B.C., MX",earthquake,11.62,31.61,0.084,6,reviewed,ci,ci
+1954-11-17T15:46:26.070Z,31.5861667,-116.225,6,3.85,ml,4,343,1.155,0.29,ci,ci3298611,2016-01-28T18:22:46.170Z,"36km ESE of Maneadero, B.C., MX",earthquake,11.99,31.61,0.098,4,reviewed,ci,ci
+1954-11-17T23:03:52.150Z,34.562,-119.1835,20,4.29,ml,9,124,0.387,0.59,ci,ci3298612,2016-01-28T17:55:30.460Z,"14km NNE of Ojai, CA",earthquake,1.21,31.61,0.253,8,reviewed,ci,ci
+1954-11-20T10:42:41.660Z,35.334,-118.6193333,6,2.82,ml,8,153,0.4087,0.56,ci,ci3298613,2016-01-28T18:27:29.580Z,"24km NE of Arvin, CA",earthquake,1.85,31.61,0.079,5,reviewed,ci,ci
+1954-11-25T03:57:22.850Z,31.8548333,-115.9573333,6,3.66,ml,7,340,1.022,0.74,ci,ci3298614,2016-01-28T17:59:49.090Z,"60km ENE of Maneadero, B.C., MX",earthquake,13.17,31.61,0.054,5,reviewed,ci,ci
+1954-11-25T06:49:05.950Z,33.9743333,-118.1395,0.32,2.65,ml,9,180,0.1756,0.34,ci,ci3298615,2016-01-28T18:18:21.080Z,"2km NE of Bell Gardens, CA",earthquake,0.91,1.31,0.106,7,reviewed,ci,ci
+1954-11-25T08:23:54.630Z,31.6258333,-116.2126667,6,3.88,ml,7,338,1.121,0.62,ci,ci3298616,2016-01-28T18:27:30.070Z,"35km ESE of Maneadero, B.C., MX",earthquake,15.49,31.61,0.097,4,reviewed,ci,ci
+1954-11-25T11:16:40.280Z,40.447,-125.711,10,6.85,mw,,,,,iscgem,iscgem891295,2022-04-26T17:48:18.538Z,"123 km W of Ferndale, California",earthquake,,15.4,0.2,,reviewed,iscgem,iscgem
+1954-11-25T14:06:45.250Z,31.658,-116.083,6,4.41,ml,8,339,1.135,0.3,ci,ci3298617,2016-01-28T18:08:53.970Z,"46km E of Maneadero, B.C., MX",earthquake,6.26,31.61,0.089,7,reviewed,ci,ci
+1954-11-26T08:49:18.870Z,36.4486667,-118.0221667,6,3.26,ml,6,305,1.001,0.61,ci,ci3298618,2016-01-28T18:08:54.460Z,"16km SSE of Lone Pine, CA",earthquake,3.67,31.61,0.227,9,reviewed,ci,ci
+1954-11-26T10:37:33.430Z,37.5935,-118.5983333,6,3.48,ml,3,326,1.9,0.44,ci,ci3298620,2016-01-28T17:59:49.620Z,"28km NW of Dixon Lane-Meadow Creek, CA",earthquake,7.05,31.61,0.429,8,reviewed,ci,ci
+1954-11-27T02:33:18.100Z,36.1881667,-117.8786667,1,3.43,ml,8,281,0.07583,0.56,ci,ci3298621,2016-01-28T18:08:54.960Z,"15km SE of Olancha, CA",earthquake,3.38,2.24,0.139,11,reviewed,ci,ci
+1954-11-27T19:38:26.210Z,31.6376667,-116.1325,6,4.13,ml,7,345,1.136,0.28,ci,ci3298623,2016-01-28T18:27:30.590Z,"42km ESE of Maneadero, B.C., MX",earthquake,7.77,31.61,0.092,8,reviewed,ci,ci
+1954-11-28T13:50:39.660Z,31.1848333,-116.2325,6,4,ml,3,355,1.537,0.76,ci,ci3298624,2016-01-28T17:59:50.110Z,"67km SSE of Maneadero, B.C., MX",earthquake,51.27,31.61,0.081,4,reviewed,ci,ci
+1954-11-28T14:51:33.610Z,33.5318333,-117.836,6,2.26,mh,4,206,0.5994,0.66,ci,ci3298625,2016-01-28T18:18:21.580Z,"5km WSW of Laguna Beach, CA",earthquake,3.82,31.61,0.253,8,reviewed,ci,ci
+1954-11-28T18:50:50.690Z,31.5576667,-116.2551667,6,3.77,ml,5,344,1.174,0.61,ci,ci3298626,2016-01-28T18:13:48.210Z,"34km ESE of Maneadero, B.C., MX",earthquake,19.61,31.61,0.055,5,reviewed,ci,ci
+1954-11-29T14:07:04.210Z,31.6951667,-116.1446667,6,4.08,ml,7,339,1.079,0.5,ci,ci3298627,2016-01-28T18:08:55.460Z,"40km E of Maneadero, B.C., MX",earthquake,12.21,31.61,0.061,7,reviewed,ci,ci
+1954-11-30T05:58:23.570Z,35.1638333,-118.931,6,2.72,ml,6,207,0.2927,0.32,ci,ci3298628,2016-01-28T18:09:14.630Z,"11km WSW of Arvin, CA",earthquake,1.85,31.61,0.224,4,reviewed,ci,ci
+1954-12-01T03:13:52.870Z,35.0455,-119.0055,1.93,2.73,ml,7,101,0.1939,0.38,ci,ci3298630,2016-01-28T18:18:22.110Z,"13km NNW of Grapevine, CA",earthquake,0.81,1.85,0.098,10,reviewed,ci,ci
+1954-12-01T21:27:43.600Z,35.2168333,-118.6931667,6,2.68,ml,9,139,0.3841,0.68,ci,ci3298631,2016-01-28T18:22:46.660Z,"12km E of Arvin, CA",earthquake,1.95,31.61,0.059,10,reviewed,ci,ci
+1954-12-02T18:52:27.170Z,35.1098333,-119.0688333,6,3.12,ml,9,87,0.2751,0.66,ci,ci3298632,2016-01-28T18:09:15.100Z,"22km SW of Lamont, CA",earthquake,1.83,31.61,0.137,7,reviewed,ci,ci
+1954-12-02T20:06:50.610Z,33.9998333,-118.412,0.73,2.11,ml,5,63,0.2489,0.21,ci,ci3298634,2016-01-28T18:27:31.090Z,"3km SSW of Culver City, CA",earthquake,1.4,1.2,0.107,2,reviewed,ci,ci
+1954-12-03T18:41:58.900Z,35.4331667,-118.8228333,13.15,2.52,mh,5,254,0.3652,0.67,ci,ci3298636,2016-01-28T18:18:23.090Z,"18km E of Oildale, CA",earthquake,5.23,31.61,0.233,12,reviewed,ci,ci
+1954-12-04T01:37:44.180Z,31.46,-116.3363333,6,3.71,ml,3,355,,0.79,ci,ci3298637,2016-01-28T17:55:30.930Z,"36km SE of Maneadero, B.C., MX",earthquake,54.16,31.61,0.086,5,reviewed,ci,ci
+1954-12-06T05:23:31.270Z,35.3466667,-118.585,6,2.78,ml,11,110,0.4111,0.59,ci,ci3298638,2016-01-28T18:18:23.590Z,"27km NNW of Tehachapi, CA",earthquake,1.28,31.61,0.146,11,reviewed,ci,ci
+1954-12-06T06:01:50.310Z,34.0338333,-117.2431667,14.12,2.58,ml,8,101,0.117,0.38,ci,ci3298639,2016-01-28T17:55:31.390Z,"2km SE of Loma Linda, CA",earthquake,0.76,1.01,0.03,3,reviewed,ci,ci
+1954-12-07T04:32:36.000Z,40.5,-126,,4.6,ml,,,,,ushis,ushis1984,2018-06-04T20:43:44.000Z,"off the coast of Northern California",earthquake,,,,,reviewed,ushis,brk
+1954-12-07T05:42:57.640Z,33.7653333,-116.9351667,6,3.03,ml,8,166,0.4151,0.31,ci,ci3298641,2016-01-28T17:59:51.060Z,"3km SE of San Jacinto, CA",earthquake,0.86,31.61,0.082,9,reviewed,ci,ci
+1954-12-11T07:33:07.910Z,31.6976667,-116.2376667,6,4.26,ml,6,344,,0.27,ci,ci3298643,2016-01-28T18:18:24.090Z,"31km E of Maneadero, B.C., MX",earthquake,10.14,31.61,0.084,8,reviewed,ci,ci
+1954-12-13T19:22:03.280Z,31.559,-116.3373333,6,4.29,ml,7,341,,0.5,ci,ci3298644,2016-01-28T17:59:51.560Z,"28km SE of Maneadero, B.C., MX",earthquake,12.44,31.61,0.056,7,reviewed,ci,ci
+1954-12-14T04:24:23.930Z,35.3428333,-119.4585,0.06,2.99,ml,7,122,0.2355,0.55,ci,ci3298645,2016-01-28T18:27:31.590Z,"6km S of Buttonwillow, CA",earthquake,2.03,3.68,0.104,4,reviewed,ci,ci
+1954-12-16T11:07:00.000Z,39.2,-118,12,7.1,mw,,,,,nn,nn19541216110700000,2024-08-06T22:43:11.226Z,"The 1954 Fairview Peak, Nevada Earthquake",earthquake,,0,,,reviewed,nn,nn
+1954-12-16T11:11:00.000Z,39.67,-117.87,12,6.9,mw,,,,,nn,nn19541216111100000,2024-08-07T00:38:04.664Z,"The 1954 Dixie Valley, Nevada Earthquake",earthquake,,0,,,reviewed,nn,nn
+1954-12-16T11:50:36.000Z,39.28,-118.12,,5,ml,,,,,ushis,ushis1987,2018-06-04T20:43:44.000Z,"48 km NNW of Gabbs, Nevada",earthquake,,,,,reviewed,ushis,brk
+1954-12-16T11:57:30.000Z,39.28,-118.12,,5,ml,,,,,ushis,ushis1988,2018-06-04T20:43:44.000Z,"48 km NNW of Gabbs, Nevada",earthquake,,,,,reviewed,ushis,brk
+1954-12-16T13:15:03.000Z,39.28,-118.12,,5,ml,,,,,ushis,ushis1989,2018-06-04T20:43:44.000Z,"48 km NNW of Gabbs, Nevada",earthquake,,,,,reviewed,ushis,brk
+1954-12-16T14:16:57.000Z,39.28,-118.12,,5.8,ml,,,,,ushis,ushis1990,2018-06-04T20:43:44.000Z,"48 km NNW of Gabbs, Nevada",earthquake,,,,,reviewed,ushis,brk
+1954-12-16T14:24:10.000Z,39.28,-118.12,,5.3,ml,,,,,ushis,ushis1991,2018-06-04T20:43:44.000Z,"48 km NNW of Gabbs, Nevada",earthquake,,,,,reviewed,ushis,brk
+1954-12-16T15:09:42.000Z,39.28,-118.12,,5.1,ml,,,,,ushis,ushis1992,2018-06-04T20:43:44.000Z,"48 km NNW of Gabbs, Nevada",earthquake,,,,,reviewed,ushis,brk
+1954-12-16T21:48:43.000Z,39.28,-118.12,,4.5,ml,,,,,ushis,ushis1993,2018-06-04T20:43:44.000Z,"48 km NNW of Gabbs, Nevada",earthquake,,,,,reviewed,ushis,brk
+1954-12-17T07:08:58.000Z,37.717,-122.133,,4.5,ml,,,,,ushis,ushis1994,2018-06-04T20:43:44.000Z,"2 km ESE of San Leandro, California",earthquake,,,,,reviewed,ushis,brk
+1954-12-17T10:15:26.000Z,39.28,-118.12,,4.5,ml,,,,,ushis,ushis1995,2018-06-04T20:43:44.000Z,"48 km NNW of Gabbs, Nevada",earthquake,,,,,reviewed,ushis,brk
+1954-12-17T10:33:29.000Z,39.28,-118.12,,4.7,ml,,,,,ushis,ushis1996,2018-06-04T20:43:44.000Z,"48 km NNW of Gabbs, Nevada",earthquake,,,,,reviewed,ushis,brk
+1954-12-17T20:16:08.120Z,35.4986667,-118.7491667,1.66,3.43,ml,12,121,0.2153,0.34,ci,ci3298646,2016-01-28T18:04:36.630Z,"25km WSW of Bodfish, CA",earthquake,0.83,2.29,0.097,11,reviewed,ci,ci
+1954-12-17T20:27:06.000Z,39.28,-118.12,,5,ml,,,,,ushis,ushis1997,2018-06-04T20:43:44.000Z,"48 km NNW of Gabbs, Nevada",earthquake,,,,,reviewed,ushis,brk
+1954-12-18T01:45:36.000Z,39.28,-118.12,,4.7,ml,,,,,ushis,ushis1998,2018-06-04T20:43:44.000Z,"48 km NNW of Gabbs, Nevada",earthquake,,,,,reviewed,ushis,brk
+1954-12-19T14:33:25.990Z,35.346,-118.5463333,6,2.68,ml,10,113,0.3215,0.31,ci,ci3298647,2016-01-28T18:00:07.690Z,"25km NNW of Tehachapi, CA",earthquake,0.71,31.61,0.112,9,reviewed,ci,ci
+1954-12-20T01:45:38.250Z,33.9918333,-118.6935,6,2.42,ml,10,172,0.4609,0.65,ci,ci3298648,2016-01-28T18:08:55.940Z,"5km S of Malibu Beach, CA",earthquake,2.1,31.61,0.18,7,reviewed,ci,ci
+1954-12-20T06:53:22.330Z,35.3745,-118.5736667,6,2.57,ml,9,104,0.2989,0.56,ci,ci3298649,2016-01-28T18:14:01.320Z,"25km SSW of Bodfish, CA",earthquake,1.53,31.61,0.142,11,reviewed,ci,ci
+1954-12-20T10:16:14.770Z,35.0388333,-118.808,7.52,2.82,ml,10,107,0.1833,0.55,ci,ci3298650,2016-01-28T18:13:48.700Z,"15km NE of Grapevine, CA",earthquake,1.03,3.15,0.204,8,reviewed,ci,ci
+1954-12-20T15:10:53.740Z,34.0271667,-116.3511667,6,2.79,ml,7,242,0.7957,0.37,ci,ci3298656,2016-01-28T18:08:56.440Z,"12km SE of Yucca Valley, CA",earthquake,1.94,31.61,0.07,5,reviewed,ci,ci
+1954-12-20T17:36:47.000Z,39.28,-118.12,,5,ml,,,,,ushis,ushis1999,2018-06-04T20:43:44.000Z,"48 km NNW of Gabbs, Nevada",earthquake,,,,,reviewed,ushis,brk
+1954-12-21T02:34:43.160Z,34.3666667,-116.3755,6,3.3,ml,9,241,0.459,0.6,ci,ci3298657,2016-01-28T18:27:32.080Z,"26km NNW of Joshua Tree, CA",earthquake,2.05,31.61,0.152,11,reviewed,ci,ci
+1954-12-21T07:11:12.290Z,32.6456667,-117.0725,6,3.27,ml,8,245,0.3394,0.66,ci,ci3298658,2016-01-28T18:14:01.920Z,"3km NW of Chula Vista, CA",earthquake,2.9,31.61,0.047,4,reviewed,ci,ci
+1954-12-21T12:44:39.050Z,31.5943333,-116.1601667,6,3.79,ml,9,339,,0.27,ci,ci3298660,2016-01-28T18:18:24.620Z,"41km ESE of Maneadero, B.C., MX",earthquake,4.16,31.61,0.07,4,reviewed,ci,ci
+1954-12-21T19:56:29.630Z,40.846,-123.893,15,6.4,mw,,,,,iscgem,iscgem891371,2025-12-19T17:31:15.531Z,"The 1954 Eureka-Arcata, California Earthquake",earthquake,,3.5,0.3,,reviewed,iscgem,iscgem
+1954-12-22T06:32:51.690Z,35.27,-118.6221667,6,2.53,mh,7,128,0.4101,0.5,ci,ci3298661,2016-01-28T18:04:37.140Z,"20km ENE of Arvin, CA",earthquake,1.53,31.61,0.184,16,reviewed,ci,ci
+1954-12-22T21:12:26.950Z,35.9953333,-120.6143333,6,3.67,ml,9,306,1.468,0.67,ci,ci3298662,2016-01-28T18:22:47.160Z,"20km WNW of Parkfield, CA",earthquake,5.04,31.61,0.307,7,reviewed,ci,ci
+1954-12-26T05:27:48.180Z,35.3005,-118.5355,6,3.13,ml,9,114,0.3649,0.52,ci,ci3298663,2016-01-28T17:59:52.040Z,"20km NNW of Tehachapi, CA",earthquake,1.39,31.61,0.153,12,reviewed,ci,ci
+1954-12-26T10:54:51.440Z,35.3515,-118.5925,6,2.74,ml,9,104,0.3253,0.62,ci,ci3298664,2016-01-28T18:18:41.570Z,"27km NE of Arvin, CA",earthquake,1.47,31.61,0.185,9,reviewed,ci,ci
+1954-12-26T23:20:00.870Z,35.3595,-118.5798333,6,2.75,ml,6,164,0.3147,0.56,ci,ci3298665,2016-01-28T18:09:15.660Z,"27km SSW of Bodfish, CA",earthquake,2.66,31.61,0.146,5,reviewed,ci,ci
+1954-12-27T19:40:00.000Z,35.0333333,-119.04,6,2.82,ml,4,172,0.7801,0.32,ci,ci3298666,2016-01-28T18:18:25.150Z,"14km NW of Grapevine, CA",earthquake,8.87,25.94,0.057,7,reviewed,ci,ci
+1954-12-29T15:03:16.630Z,35.2785,-118.7603333,6,2.85,ml,5,195,0.4261,0.76,ci,ci3298669,2016-01-28T18:04:37.690Z,"10km NE of Arvin, CA",earthquake,8.17,31.61,0.056,5,reviewed,ci,ci
+1954-12-30T00:25:27.610Z,31.559,-116.2941667,6,3.62,ml,5,344,,0.84,ci,ci3298670,2016-01-28T18:08:56.930Z,"31km SE of Maneadero, B.C., MX",earthquake,22.32,31.61,0.146,5,reviewed,ci,ci
+1954-12-30T06:08:25.010Z,35.5083333,-118.7981667,0.01,2.87,ml,9,190,0.1949,0.58,ci,ci3298671,2016-01-28T18:22:47.690Z,"22km ENE of Oildale, CA",earthquake,1.67,2.77,0.146,9,reviewed,ci,ci
+1954-12-30T09:16:13.000Z,40.783,-123.867,,4.7,ml,,,,,ushis,ushis2001,2018-06-04T20:43:44.000Z,"14 km SE of Blue Lake, California",earthquake,,,,,reviewed,ushis,brk
+1954-12-31T16:56:52.750Z,37.5108333,-117.9565,6,3.72,ml,2,356,0.5053,0.28,ci,ci3298672,2016-01-28T18:22:48.180Z,"42km ENE of Bishop, CA",earthquake,23.09,31.61,0.03,7,reviewed,ci,ci

@@ -1,0 +1,24 @@
+{
+    "fn_catalog": "../Datasets/ETAS_simulated/data/preprocessed_catalog/ETAS_simulated.csv",
+    "data_path": "outputs/Synthetic/20_complete_ideal/",
+    "auxiliary_start": "1950-01-01 00:00:00",
+    "timewindow_start": "1960-01-01 00:00:00",
+    "timewindow_end": "2000-01-01 00:00:00",
+    "testwindow_end": "2020-12-31 00:00:00",
+    "theta_0": {
+        "log10_mu": -5.97,
+        "log10_k0": -3.10,
+        "a": 2.65,
+        "log10_c": -2.95,
+        "omega": -0.03,
+        "log10_tau": 3.99,
+        "log10_d": -0.35,
+        "gamma": 1.22,
+        "rho": 0.51
+    },
+    "mc": 2.0,
+    "delta_m": 0.1,
+    "coppersmith_multiplier": 100,
+    "shape_coords": "../Datasets/ETAS_simulated/data/california_shape.npy",
+    "id": "0"
+}

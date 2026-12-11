@@ -1,0 +1,22 @@
+{
+    "seed_for_simulation": 1553,
+    "fn_store": "outputs/synthetic_catalog_generation/simulated_catalog.csv",
+    "shape_coords": "../Datasets/ETAS_simulated/data/california_shape.npy",
+    "burn_start": "1850-01-01 00:00:00",
+    "primary_start": "1950-01-01 00:00:00",
+    "end": "2020-01-01 00:00:00",
+    "delta_m": 0.1,
+    "mc": 2.0,
+    "beta": 2.30,
+    "parameters": {
+        "log10_mu": -5.97,
+        "log10_k0": -3.10,
+        "a": 2.65,
+        "log10_c": -2.95,
+        "omega": -0.03,
+        "log10_tau": 3.99,
+        "log10_d": -0.35,
+        "gamma": 1.22,
+        "rho": 0.51
+    }
+}

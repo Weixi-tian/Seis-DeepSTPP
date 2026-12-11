@@ -1,0 +1,61 @@
+>>> predict_etas.py SaltonSea10 started at Fri Apr 24 03:39:43 CST 2026
+24-04-26 03:40:31 : INFO     : etas.inversion  - INITIALIZING...
+24-04-26 03:40:31 : INFO     : etas.inversion  -   model is named NoName ETAS Model, has ID 0
+24-04-26 03:40:31 : INFO     : etas.inversion  -   Time Window: 
+      2008-01-01 00:00:00 (aux start)
+      2009-01-01 00:00:00 (start)
+      2016-01-01 00:00:00 (end).
+24-04-26 03:40:31 : INFO     : etas.inversion  -   free_productivity: False, free_background: False
+24-04-26 03:40:31 : INFO     : etas.inversion  - PREPARING NoName ETAS Model
+24-04-26 03:40:31 : INFO     : etas.inversion  -   filtering catalog...
+24-04-26 03:40:31 : INFO     : etas.inversion  -   45570 out of 45570 events are within time window.
+24-04-26 03:40:31 : INFO     : etas.inversion  -   Coordinates of region: [array([  32.5, -116. ]), array([  32.5, -115. ]), array([  33.3, -115. ]), array([  33.3, -116. ])]
+24-04-26 03:40:32 : INFO     : etas.inversion  - Region has 8300.518158068538 square km
+24-04-26 03:40:32 : INFO     : etas.inversion  - 45562 events lie within target region.
+24-04-26 03:40:32 : INFO     : etas.inversion  - 45562 events are above completeness.
+Precomputing Intgral
+Done
++----------+---Poisson--+------------+
++---------+----------+----------+
+|     nll |      sll |      tll |
++=========+==========+==========+
+| 8.90147 | -9.02407 | 0.122608 |
++---------+----------+----------+
+/share/home/tianwx/environment/yml/etas-main/etas/evaluation.py:389: RuntimeWarning: divide by zero encountered in log
+  self.LL= np.log(self.lambd) - self.int_lambd
+/share/home/tianwx/environment/yml/etas-main/etas/evaluation.py:390: RuntimeWarning: divide by zero encountered in log
+  self.TLL = np.log(self.lambd_star) - self.int_lambd
+/share/home/tianwx/environment/yml/etas-main/etas/evaluation.py:391: RuntimeWarning: invalid value encountered in subtract
+  self.SLL = self.LL - self.TLL
+24-04-26 03:47:16 : INFO     : etas.inversion  -   Data will be stored in output_data_SaltonSea/10/
+area:  8300.518158068538
++----------+----ETAS----+------------+
++-----------+----------+---------+
+|       nll |      sll |     tll |
++===========+==========+=========+
+| 0.0872087 | -2.41807 | 2.33086 |
++-----------+----------+---------+
+	Command being timed: "python predict_etas.py SaltonSea10"
+	User time (seconds): 429.03
+	System time (seconds): 32.33
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 7:34.18
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 263200
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 18413241
+	Voluntary context switches: 100609
+	Involuntary context switches: 19715
+	Swaps: 0
+	File system inputs: 676176
+	File system outputs: 14272
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+>>> predict_etas.py SaltonSea10 finished at Fri Apr 24 03:47:17 CST 2026

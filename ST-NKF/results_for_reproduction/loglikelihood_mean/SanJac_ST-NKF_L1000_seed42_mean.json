@@ -1,0 +1,28 @@
+{
+  "catalog": "SanJac",
+  "model": "ST-NKF",
+  "history_length": 1000,
+  "seed": 42,
+  "area_km2": 10306.063185775638,
+  "auxiliary_events": 1672,
+  "scores": {
+    "train": {
+      "n_events": 11761,
+      "mean_total_ll": -4.450790882110596,
+      "mean_temporal_ll": 1.1646238565444946,
+      "mean_spatial_ll": -5.615414619445801
+    },
+    "val": {
+      "n_events": 3448,
+      "mean_total_ll": -5.389834880828857,
+      "mean_temporal_ll": 0.6734853386878967,
+      "mean_spatial_ll": -6.063320159912109
+    },
+    "test": {
+      "n_events": 4398,
+      "mean_total_ll": -4.545953750610352,
+      "mean_temporal_ll": 1.1043585538864136,
+      "mean_spatial_ll": -5.650312423706055
+    }
+  }
+}

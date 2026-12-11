@@ -1,0 +1,28 @@
+{
+  "catalog": "SanJac",
+  "model": "ETAS-Truncated",
+  "history_length": 100,
+  "seed": 42,
+  "area_km2": 10306.063185775638,
+  "auxiliary_events": 1672,
+  "scores": {
+    "train": {
+      "n_events": 11761,
+      "mean_total_ll": -5.06681489944458,
+      "mean_temporal_ll": 1.1640841960906982,
+      "mean_spatial_ll": -6.230898857116699
+    },
+    "val": {
+      "n_events": 3448,
+      "mean_total_ll": -6.073821067810059,
+      "mean_temporal_ll": 0.6303983330726624,
+      "mean_spatial_ll": -6.704219818115234
+    },
+    "test": {
+      "n_events": 4398,
+      "mean_total_ll": -5.10689115524292,
+      "mean_temporal_ll": 1.101864218711853,
+      "mean_spatial_ll": -6.208755016326904
+    }
+  }
+}

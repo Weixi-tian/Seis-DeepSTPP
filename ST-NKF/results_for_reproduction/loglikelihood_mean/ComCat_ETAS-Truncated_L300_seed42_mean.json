@@ -1,0 +1,28 @@
+{
+  "catalog": "ComCat",
+  "model": "ETAS-Truncated",
+  "history_length": 300,
+  "seed": 42,
+  "area_km2": 959822.9591782562,
+  "auxiliary_events": 11846,
+  "scores": {
+    "train": {
+      "n_events": 44276,
+      "mean_total_ll": -7.722203254699707,
+      "mean_temporal_ll": 1.4842751026153564,
+      "mean_spatial_ll": -9.2064790725708
+    },
+    "val": {
+      "n_events": 14792,
+      "mean_total_ll": -8.43637466430664,
+      "mean_temporal_ll": 1.1752712726593018,
+      "mean_spatial_ll": -9.611645698547363
+    },
+    "test": {
+      "n_events": 9407,
+      "mean_total_ll": -7.497857093811035,
+      "mean_temporal_ll": 1.5081456899642944,
+      "mean_spatial_ll": -9.006003379821777
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "format_version": 1,
+  "run": {
+    "mode": "neural",
+    "catalog": "WHITE",
+    "history_length": 20,
+    "seed": 42,
+    "magnitude_cutoff": 0.6,
+    "network": {
+      "size_layer": 5,
+      "size_nn": 32
+    },
+    "catalog_sha256": "b4491fdb654cf560fd4becc7a479db19ee04e12f769e43d999138f2d45e23d34",
+    "split_days": {
+      "auxiliary_start": 13879.0,
+      "training_start": 14245.0,
+      "validation_start": 16071.0,
+      "testing_start": 17167.0,
+      "testing_end": 18628.0
+    }
+  },
+  "area_km2": 4000.1951077576164,
+  "normalization": {
+    "max_time": 6.398100185184376,
+    "max_mag": 5.13,
+    "max_dis": 92.0227963205962
+  },
+  "background_mu": 0.000753928383346647,
+  "weights_sha256": "d68916e212f45a88e723447c95fe34b420ee2e7b32ed3e0ade7101fda4b10fb2"
+}

@@ -1,0 +1,28 @@
+{
+  "catalog": "SaltonSea",
+  "model": "ST-NKF",
+  "history_length": 50,
+  "seed": 42,
+  "area_km2": 8300.518158068538,
+  "auxiliary_events": 2144,
+  "scores": {
+    "train": {
+      "n_events": 36636,
+      "mean_total_ll": -1.011969804763794,
+      "mean_temporal_ll": 3.7700822353363037,
+      "mean_spatial_ll": -4.782052040100098
+    },
+    "val": {
+      "n_events": 2682,
+      "mean_total_ll": -3.051151990890503,
+      "mean_temporal_ll": 0.9615963697433472,
+      "mean_spatial_ll": -4.0127482414245605
+    },
+    "test": {
+      "n_events": 4100,
+      "mean_total_ll": -0.7289861440658569,
+      "mean_temporal_ll": 2.283970832824707,
+      "mean_spatial_ll": -3.0129568576812744
+    }
+  }
+}

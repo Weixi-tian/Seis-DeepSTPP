@@ -1,0 +1,30 @@
+{
+  "format_version": 1,
+  "run": {
+    "mode": "empirical",
+    "catalog": "SanJac",
+    "history_length": 200,
+    "seed": 42,
+    "magnitude_cutoff": 1.0,
+    "network": {
+      "size_layer": 5,
+      "size_nn": 32
+    },
+    "catalog_sha256": "5874af0e7b5b4a4dec2366afb8e3d1a849e1d796901ff854fb71247b14977520",
+    "split_days": {
+      "auxiliary_start": 13879.0,
+      "training_start": 14245.0,
+      "validation_start": 16071.0,
+      "testing_start": 16801.0,
+      "testing_end": 17532.0
+    }
+  },
+  "area_km2": 10306.063185775638,
+  "normalization": {
+    "max_time": 54.48065834490808,
+    "max_mag": 5.43,
+    "max_dis": 139.50974687485385
+  },
+  "background_mu": 0.00018776503566186875,
+  "weights_sha256": "4f1195c1b9578f6290c50839ffb599d5a7e3baf6310e5ec9a8003d0c40754561"
+}

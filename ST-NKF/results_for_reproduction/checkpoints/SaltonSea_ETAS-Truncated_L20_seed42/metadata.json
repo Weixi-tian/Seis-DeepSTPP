@@ -1,0 +1,30 @@
+{
+  "format_version": 1,
+  "run": {
+    "mode": "empirical",
+    "catalog": "SaltonSea",
+    "history_length": 20,
+    "seed": 42,
+    "magnitude_cutoff": 1.0,
+    "network": {
+      "size_layer": 5,
+      "size_nn": 32
+    },
+    "catalog_sha256": "bfea001aceaa0b95d1054ecc9a431e345ad584464d9fb6df8217e837ddc2a654",
+    "split_days": {
+      "auxiliary_start": 13879.0,
+      "training_start": 14245.0,
+      "validation_start": 16071.0,
+      "testing_start": 16801.0,
+      "testing_end": 17532.0
+    }
+  },
+  "area_km2": 8300.518158068538,
+  "normalization": {
+    "max_time": 13.693319212963615,
+    "max_mag": 5.72,
+    "max_dis": 109.17860904054608
+  },
+  "background_mu": 0.00012549193343147635,
+  "weights_sha256": "b0a974ede75cdfb1038df18dce28117a47f7bf74c69ba7e44580704b5c681c68"
+}

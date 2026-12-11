@@ -1,0 +1,94 @@
+{
+    "name": "NoName ETAS Model",
+    "id": "0",
+    "fn_catalog": "../Datasets/ETAS_simulated/data/preprocessed_catalog/ETAS_simulated_incompleted.csv",
+    "auxiliary_start": "1950-01-01 00:00:00",
+    "timewindow_start": "1960-01-01 00:00:00",
+    "timewindow_end": "2000-01-01 00:00:00",
+    "testwindow_end": "2020-12-31 00:00:00",
+    "timewindow_length": 14610.0,
+    "shape_coords": "[array([  43.5, -125.7]), array([  43.5, -118.5]), array([  39.7, -118.5]), array([  36.1, -113.6]), array([  34.6, -112.6]), array([  34.3, -112.6]), array([  32.7, -113.1]), array([  31.8, -113.2]), array([  31.2, -114.5]), array([  31. , -117.1]), array([  31.1, -117.4]), array([  31.5, -118.3]), array([  32.4, -118.8]), array([  33.3, -121.3]), array([  34., -122.]), array([  37.5, -124.3]), array([  40. , -125.9]), array([  40.5, -125.9]), array([  43. , -125.7]), array([  43.5, -125.7])]",
+    "delta_m": 0.1,
+    "mc": 2.0,
+    "m_ref": 2.0,
+    "coppersmith_multiplier": 100,
+    "earth_radius": 6378.1,
+    "bw_sq": 1,
+    "free_productivity": false,
+    "free_background": false,
+    "bg_term": null,
+    "preparation_done": true,
+    "inversion_done": true,
+    "n_target_events": 81404,
+    "area": 959822.9591782562,
+    "log10_mu_range": [
+        -10,
+        0
+    ],
+    "log10_k0_range": [
+        -10,
+        0
+    ],
+    "a_range": [
+        -20,
+        10
+    ],
+    "log10_c_range": [
+        0.01,
+        20
+    ],
+    "omega_range": [
+        -8,
+        0
+    ],
+    "log10_tau_range": [
+        -0.99,
+        1
+    ],
+    "log10_d_range": [
+        0.01,
+        12.26
+    ],
+    "gamma_range": [
+        -4,
+        3
+    ],
+    "rho_range": [
+        -1,
+        5.0
+    ],
+    "beta": 2.039846750702288,
+    "b_positive": false,
+    "three_dim": false,
+    "space_unit_in_meters": 1000,
+    "n_hat": 18119.074083736617,
+    "i_hat": 0,
+    "calculation_date": "2026-05-24 11:48:32.994552",
+    "initial_values": {
+        "log10_mu": -5.97,
+        "log10_iota": null,
+        "log10_k0": -3.1,
+        "a": 2.65,
+        "log10_c": -2.95,
+        "omega": -0.03,
+        "log10_tau": 3.99,
+        "log10_d": -0.35,
+        "gamma": 1.22,
+        "rho": 0.51
+    },
+    "final_parameters": {
+        "log10_mu": -5.888741843567889,
+        "log10_iota": null,
+        "log10_k0": -2.775208096275806,
+        "a": 2.9412054553425566,
+        "log10_c": -3.0213635544769986,
+        "omega": -0.10297494222061071,
+        "log10_tau": 3.376655885276701,
+        "log10_d": -0.12717562699891233,
+        "gamma": 1.2875110343422824,
+        "rho": 0.8313222062478388
+    },
+    "n_iterations": 14,
+    "fn_ip": "results_for_reproduction/Synthetic/20_incompleted/trig_and_bg_probs_0.csv",
+    "fn_src": "results_for_reproduction/Synthetic/20_incompleted/sources_0.csv"
+}

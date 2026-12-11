@@ -1,0 +1,979 @@
+>>> invert_etas.py WHITE06 started at Thu Apr 23 18:37:25 CST 2026
+23-04-26 18:37:26 : INFO     : etas.inversion  - INITIALIZING...
+23-04-26 18:37:26 : INFO     : etas.inversion  -   model is named NoName ETAS Model, has ID 0
+23-04-26 18:37:27 : INFO     : etas.inversion  -   Time Window: 
+      2008-01-01 00:00:00 (aux start)
+      2009-01-01 00:00:00 (start)
+      2017-01-01 00:00:00 (end).
+23-04-26 18:37:27 : INFO     : etas.inversion  -   free_productivity: False, free_background: False
+23-04-26 18:37:27 : INFO     : etas.inversion  - PREPARING NoName ETAS Model
+23-04-26 18:37:27 : INFO     : etas.inversion  -   filtering catalog...
+23-04-26 18:37:27 : INFO     : etas.inversion  -   34556 out of 58636 events are within time window.
+23-04-26 18:37:27 : INFO     : etas.inversion  -   Coordinates of region: [array([  33.599, -117.133]), array([  33.966, -116.83 ]), array([  33.554, -116.119]), array([  33.182, -116.429])]
+23-04-26 18:37:27 : INFO     : etas.inversion  - Region has 4000.1951077576164 square km
+23-04-26 18:37:27 : INFO     : etas.inversion  - 34551 events lie within target region.
+23-04-26 18:37:27 : DEBUG    : etas.inversion  -   Checking for rounding issues...
+23-04-26 18:37:27 : WARNING  : etas.inversion  -   Rounding issues found. Check if delta_m and mc_current are set correctly.
+23-04-26 18:37:27 : INFO     : etas.inversion  - 34551 events are above completeness.
+23-04-26 18:37:27 : INFO     : etas.inversion  -   using input initial values for theta
+23-04-26 18:37:27 : INFO     : etas.inversion  -   calculating distances...
+23-04-26 18:37:27 : INFO     : etas.inversion  -     beta is 1.952597355266993
+23-04-26 18:37:27 : INFO     : etas.inversion  -   number of sources: 34551
+23-04-26 18:37:27 : INFO     : etas.inversion  -   number of targets: 32355
+23-04-26 18:37:27 : INFO     : etas.inversion  -     assuming 2D lat/long coordinates.
+23-04-26 18:42:24 : DEBUG    : etas.inversion  -   took 0:04:57.170943 to prepare the data
+23-04-26 18:42:25 : INFO     : etas.inversion  -   preparing source and target events..
+23-04-26 18:42:25 : INFO     : etas.inversion  -   beta of primary catalog is 1.952597355266993
+23-04-26 18:42:25 : INFO     : etas.inversion  - START INVERSION
+23-04-26 18:42:25 : INFO     : etas.inversion  -   iteration 0
+23-04-26 18:42:25 : DEBUG    : etas.inversion  -     expectation step
+23-04-26 18:42:25 : DEBUG    : etas.inversion  -     calculating gij
+23-04-26 18:42:28 : DEBUG    : etas.inversion  -     calculating Pij
+23-04-26 18:42:30 : DEBUG    : etas.inversion  -     calculating n_hat and l_hat
+23-04-26 18:42:31 : DEBUG    : etas.inversion  -     expectation step took 0:00:06.227866
+23-04-26 18:42:31 : DEBUG    : etas.inversion  -       n_hat: 51.245715767157186
+23-04-26 18:42:31 : DEBUG    : etas.inversion  -       i_hat: 0
+23-04-26 18:42:31 : DEBUG    : etas.inversion  -     optimizing parameters
+23-04-26 18:56:05 : DEBUG    : etas.inversion  -     optimization step took 0:13:34.297363
+23-04-26 18:56:05 : INFO     : etas.inversion  -     new parameters:
+23-04-26 18:56:05 : INFO     : etas.inversion  - {   'a': np.float64(2.496946499679341),
+    'gamma': np.float64(1.9377625466990256),
+    'log10_c': np.float64(-3.523762973194798),
+    'log10_d': np.float64(-1.488905933632479),
+    'log10_iota': None,
+    'log10_k0': np.float64(-3.238269481622287),
+    'log10_mu': np.float64(-5.358103822509774),
+    'log10_tau': np.float64(2.9525650907124685),
+    'omega': np.float64(-0.1672422977037404),
+    'rho': np.float64(0.8226578491003077)}
+23-04-26 18:56:05 : INFO     : etas.inversion  -     difference to previous: 4.934878668409736
+23-04-26 18:56:05 : DEBUG    : etas.inversion  -     branching ratio: 1.1372133384293515
+23-04-26 18:56:05 : INFO     : etas.inversion  -   iteration 1
+23-04-26 18:56:05 : DEBUG    : etas.inversion  -     expectation step
+23-04-26 18:56:05 : DEBUG    : etas.inversion  -     calculating gij
+23-04-26 18:56:09 : DEBUG    : etas.inversion  -     calculating Pij
+23-04-26 18:56:12 : DEBUG    : etas.inversion  -     calculating n_hat and l_hat
+23-04-26 18:56:12 : DEBUG    : etas.inversion  -     expectation step took 0:00:07.265141
+23-04-26 18:56:12 : DEBUG    : etas.inversion  -       n_hat: 121.62719063534075
+23-04-26 18:56:12 : DEBUG    : etas.inversion  -       i_hat: 0
+23-04-26 18:56:12 : DEBUG    : etas.inversion  -     optimizing parameters
+23-04-26 19:09:19 : DEBUG    : etas.inversion  -     optimization step took 0:13:06.786890
+23-04-26 19:09:19 : INFO     : etas.inversion  -     new parameters:
+23-04-26 19:09:19 : INFO     : etas.inversion  - {   'a': np.float64(2.5505680141820983),
+    'gamma': np.float64(2.287046110256503),
+    'log10_c': np.float64(-3.866835589308706),
+    'log10_d': np.float64(-1.9758313191758723),
+    'log10_iota': None,
+    'log10_k0': np.float64(-3.53032617533825),
+    'log10_mu': np.float64(-4.982730710511883),
+    'log10_tau': np.float64(2.8650554152501555),
+    'omega': np.float64(-0.20327086292774582),
+    'rho': np.float64(0.7468952748074171)}
+23-04-26 19:09:19 : INFO     : etas.inversion  -     difference to previous: 2.099633700410599
+23-04-26 19:09:19 : DEBUG    : etas.inversion  -     branching ratio: 1.084739588946575
+23-04-26 19:09:19 : INFO     : etas.inversion  -   iteration 2
+23-04-26 19:09:19 : DEBUG    : etas.inversion  -     expectation step
+23-04-26 19:09:19 : DEBUG    : etas.inversion  -     calculating gij
+23-04-26 19:09:23 : DEBUG    : etas.inversion  -     calculating Pij
+23-04-26 19:09:26 : DEBUG    : etas.inversion  -     calculating n_hat and l_hat
+23-04-26 19:09:27 : DEBUG    : etas.inversion  -     expectation step took 0:00:07.833549
+23-04-26 19:09:27 : DEBUG    : etas.inversion  -       n_hat: 284.3796003346761
+23-04-26 19:09:27 : DEBUG    : etas.inversion  -       i_hat: 0
+23-04-26 19:09:27 : DEBUG    : etas.inversion  -     optimizing parameters
+23-04-26 19:23:18 : DEBUG    : etas.inversion  -     optimization step took 0:13:50.970041
+23-04-26 19:23:18 : INFO     : etas.inversion  -     new parameters:
+23-04-26 19:23:18 : INFO     : etas.inversion  - {   'a': np.float64(2.5367389476270543),
+    'gamma': np.float64(2.5133578136534136),
+    'log10_c': np.float64(-3.942761967220074),
+    'log10_d': np.float64(-2.316175515616958),
+    'log10_iota': None,
+    'log10_k0': np.float64(-3.6708778040446504),
+    'log10_mu': np.float64(-4.613862946438594),
+    'log10_tau': np.float64(2.855569437158927),
+    'omega': np.float64(-0.2125706332761078),
+    'rho': np.float64(0.6754212636597055)}
+23-04-26 19:23:18 : INFO     : etas.inversion  -     difference to previous: 1.2560904966713997
+23-04-26 19:23:18 : DEBUG    : etas.inversion  -     branching ratio: 1.0729321214962224
+23-04-26 19:23:18 : INFO     : etas.inversion  -   iteration 3
+23-04-26 19:23:18 : DEBUG    : etas.inversion  -     expectation step
+23-04-26 19:23:18 : DEBUG    : etas.inversion  -     calculating gij
+23-04-26 19:23:22 : DEBUG    : etas.inversion  -     calculating Pij
+23-04-26 19:23:25 : DEBUG    : etas.inversion  -     calculating n_hat and l_hat
+23-04-26 19:23:26 : DEBUG    : etas.inversion  -     expectation step took 0:00:07.806140
+23-04-26 19:23:26 : DEBUG    : etas.inversion  -       n_hat: 583.1067361294178
+23-04-26 19:23:26 : DEBUG    : etas.inversion  -       i_hat: 0
+23-04-26 19:23:26 : DEBUG    : etas.inversion  -     optimizing parameters
+23-04-26 19:35:58 : DEBUG    : etas.inversion  -     optimization step took 0:12:31.866019
+23-04-26 19:35:58 : INFO     : etas.inversion  -     new parameters:
+23-04-26 19:35:58 : INFO     : etas.inversion  - {   'a': np.float64(2.512630024685842),
+    'gamma': np.float64(2.6351872031814456),
+    'log10_c': np.float64(-3.955757604584007),
+    'log10_d': np.float64(-2.538368657784204),
+    'log10_iota': None,
+    'log10_k0': np.float64(-3.7454362354978916),
+    'log10_mu': np.float64(-4.302013327485489),
+    'log10_tau': np.float64(2.866948656913459),
+    'omega': np.float64(-0.21340739135576894),
+    'rho': np.float64(0.6277955666576762)}
+23-04-26 19:35:58 : INFO     : etas.inversion  -     difference to previous: 0.8273768172429925
+23-04-26 19:35:58 : DEBUG    : etas.inversion  -     branching ratio: 1.0679710715193946
+23-04-26 19:35:58 : INFO     : etas.inversion  -   iteration 4
+23-04-26 19:35:58 : DEBUG    : etas.inversion  -     expectation step
+23-04-26 19:35:58 : DEBUG    : etas.inversion  -     calculating gij
+23-04-26 19:36:02 : DEBUG    : etas.inversion  -     calculating Pij
+23-04-26 19:36:05 : DEBUG    : etas.inversion  -     calculating n_hat and l_hat
+23-04-26 19:36:05 : DEBUG    : etas.inversion  -     expectation step took 0:00:07.143760
+23-04-26 19:36:05 : DEBUG    : etas.inversion  -       n_hat: 1007.4657292913599
+23-04-26 19:36:05 : DEBUG    : etas.inversion  -       i_hat: 0
+23-04-26 19:36:05 : DEBUG    : etas.inversion  -     optimizing parameters
+23-04-26 19:47:40 : DEBUG    : etas.inversion  -     optimization step took 0:11:34.960134
+23-04-26 19:47:40 : INFO     : etas.inversion  -     new parameters:
+23-04-26 19:47:40 : INFO     : etas.inversion  - {   'a': np.float64(2.4744620883967765),
+    'gamma': np.float64(2.6743321484594875),
+    'log10_c': np.float64(-3.9490223603063757),
+    'log10_d': np.float64(-2.6776547317495254),
+    'log10_iota': None,
+    'log10_k0': np.float64(-3.7861227336044694),
+    'log10_mu': np.float64(-4.064531104187136),
+    'log10_tau': np.float64(2.8804486464289254),
+    'omega': np.float64(-0.21112947564147422),
+    'rho': np.float64(0.5978129423345916)}
+23-04-26 19:47:40 : INFO     : etas.inversion  -     difference to previous: 0.5472634507678366
+23-04-26 19:47:40 : DEBUG    : etas.inversion  -     branching ratio: 1.061463092692573
+23-04-26 19:47:40 : INFO     : etas.inversion  -   iteration 5
+23-04-26 19:47:40 : DEBUG    : etas.inversion  -     expectation step
+23-04-26 19:47:40 : DEBUG    : etas.inversion  -     calculating gij
+23-04-26 19:47:44 : DEBUG    : etas.inversion  -     calculating Pij
+23-04-26 19:47:47 : DEBUG    : etas.inversion  -     calculating n_hat and l_hat
+23-04-26 19:47:48 : DEBUG    : etas.inversion  -     expectation step took 0:00:07.244486
+23-04-26 19:47:48 : DEBUG    : etas.inversion  -       n_hat: 1492.1640313669036
+23-04-26 19:47:48 : DEBUG    : etas.inversion  -       i_hat: 0
+23-04-26 19:47:48 : DEBUG    : etas.inversion  -     optimizing parameters
+23-04-26 20:01:13 : DEBUG    : etas.inversion  -     optimization step took 0:13:25.454471
+23-04-26 20:01:13 : INFO     : etas.inversion  -     new parameters:
+23-04-26 20:01:13 : INFO     : etas.inversion  - {   'a': np.float64(2.4198134454456617),
+    'gamma': np.float64(2.6552475765811807),
+    'log10_c': np.float64(-3.935734266849675),
+    'log10_d': np.float64(-2.7633029473373787),
+    'log10_iota': None,
+    'log10_k0': np.float64(-3.80603542680908),
+    'log10_mu': np.float64(-3.89394481885955),
+    'log10_tau': np.float64(2.8908755683306597),
+    'omega': np.float64(-0.20786920677174173),
+    'rho': np.float64(0.5779497228730702)}
+23-04-26 20:01:13 : INFO     : etas.inversion  -     difference to previous: 0.3967189126391608
+23-04-26 20:01:13 : DEBUG    : etas.inversion  -     branching ratio: 1.0502666613476475
+23-04-26 20:01:13 : INFO     : etas.inversion  -   iteration 6
+23-04-26 20:01:13 : DEBUG    : etas.inversion  -     expectation step
+23-04-26 20:01:13 : DEBUG    : etas.inversion  -     calculating gij
+23-04-26 20:01:17 : DEBUG    : etas.inversion  -     calculating Pij
+23-04-26 20:01:20 : DEBUG    : etas.inversion  -     calculating n_hat and l_hat
+23-04-26 20:01:20 : DEBUG    : etas.inversion  -     expectation step took 0:00:07.132498
+23-04-26 20:01:21 : DEBUG    : etas.inversion  -       n_hat: 1963.1309327511483
+23-04-26 20:01:21 : DEBUG    : etas.inversion  -       i_hat: 0
+23-04-26 20:01:21 : DEBUG    : etas.inversion  -     optimizing parameters
+23-04-26 20:14:59 : DEBUG    : etas.inversion  -     optimization step took 0:13:38.084120
+23-04-26 20:14:59 : INFO     : etas.inversion  -     new parameters:
+23-04-26 20:14:59 : INFO     : etas.inversion  - {   'a': np.float64(2.3521807373628256),
+    'gamma': np.float64(2.598580081508115),
+    'log10_c': np.float64(-3.9218341098240326),
+    'log10_d': np.float64(-2.8152751806141727),
+    'log10_iota': None,
+    'log10_k0': np.float64(-3.8119864521285782),
+    'log10_mu': np.float64(-3.7748121197452713),
+    'log10_tau': np.float64(2.897900630783331),
+    'omega': np.float64(-0.20461060959498492),
+    'rho': np.float64(0.5633025451893101)}
+23-04-26 20:14:59 : INFO     : etas.inversion  -     difference to previous: 0.3401871552053026
+23-04-26 20:14:59 : DEBUG    : etas.inversion  -     branching ratio: 1.035626008812809
+23-04-26 20:14:59 : INFO     : etas.inversion  -   iteration 7
+23-04-26 20:14:59 : DEBUG    : etas.inversion  -     expectation step
+23-04-26 20:14:59 : DEBUG    : etas.inversion  -     calculating gij
+23-04-26 20:15:03 : DEBUG    : etas.inversion  -     calculating Pij
+23-04-26 20:15:06 : DEBUG    : etas.inversion  -     calculating n_hat and l_hat
+23-04-26 20:15:07 : DEBUG    : etas.inversion  -     expectation step took 0:00:07.899286
+23-04-26 20:15:07 : DEBUG    : etas.inversion  -       n_hat: 2374.352559356873
+23-04-26 20:15:07 : DEBUG    : etas.inversion  -       i_hat: 0
+23-04-26 20:15:07 : DEBUG    : etas.inversion  -     optimizing parameters
+23-04-26 20:26:01 : DEBUG    : etas.inversion  -     optimization step took 0:10:54.270592
+23-04-26 20:26:01 : INFO     : etas.inversion  -     new parameters:
+23-04-26 20:26:01 : INFO     : etas.inversion  - {   'a': np.float64(2.277446134771967),
+    'gamma': np.float64(2.51963328756042),
+    'log10_c': np.float64(-3.909564776576129),
+    'log10_d': np.float64(-2.846017545066145),
+    'log10_iota': None,
+    'log10_k0': np.float64(-3.808645743898871),
+    'log10_mu': np.float64(-3.6922161796807362),
+    'log10_tau': np.float64(2.9024806216255996),
+    'omega': np.float64(-0.20176665469009164),
+    'rho': np.float64(0.5513651648704991)}
+23-04-26 20:26:01 : INFO     : etas.inversion  -     difference to previous: 0.3019910685986449
+23-04-26 20:26:01 : DEBUG    : etas.inversion  -     branching ratio: 1.0203210428151683
+23-04-26 20:26:01 : INFO     : etas.inversion  -   iteration 8
+23-04-26 20:26:01 : DEBUG    : etas.inversion  -     expectation step
+23-04-26 20:26:01 : DEBUG    : etas.inversion  -     calculating gij
+23-04-26 20:26:04 : DEBUG    : etas.inversion  -     calculating Pij
+23-04-26 20:26:07 : DEBUG    : etas.inversion  -     calculating n_hat and l_hat
+23-04-26 20:26:08 : DEBUG    : etas.inversion  -     expectation step took 0:00:06.712387
+23-04-26 20:26:08 : DEBUG    : etas.inversion  -       n_hat: 2711.6611785480372
+23-04-26 20:26:08 : DEBUG    : etas.inversion  -       i_hat: 0
+23-04-26 20:26:08 : DEBUG    : etas.inversion  -     optimizing parameters
+23-04-26 20:40:55 : DEBUG    : etas.inversion  -     optimization step took 0:14:47.333474
+23-04-26 20:40:55 : INFO     : etas.inversion  -     new parameters:
+23-04-26 20:40:55 : INFO     : etas.inversion  - {   'a': np.float64(2.2011664925177805),
+    'gamma': np.float64(2.429393726542311),
+    'log10_c': np.float64(-3.899308588367175),
+    'log10_d': np.float64(-2.8632304950183607),
+    'log10_iota': None,
+    'log10_k0': np.float64(-3.7996018309321444),
+    'log10_mu': np.float64(-3.6345259623777566),
+    'log10_tau': np.float64(2.9055926461730874),
+    'omega': np.float64(-0.1994355281703218),
+    'rho': np.float64(0.5410581179932107)}
+23-04-26 20:40:55 : INFO     : etas.inversion  -     difference to previous: 0.27647266964771766
+23-04-26 20:40:55 : DEBUG    : etas.inversion  -     branching ratio: 1.0064489070759464
+23-04-26 20:40:55 : INFO     : etas.inversion  -   iteration 9
+23-04-26 20:40:55 : DEBUG    : etas.inversion  -     expectation step
+23-04-26 20:40:55 : DEBUG    : etas.inversion  -     calculating gij
+23-04-26 20:40:59 : DEBUG    : etas.inversion  -     calculating Pij
+23-04-26 20:41:02 : DEBUG    : etas.inversion  -     calculating n_hat and l_hat
+23-04-26 20:41:02 : DEBUG    : etas.inversion  -     expectation step took 0:00:06.991802
+23-04-26 20:41:02 : DEBUG    : etas.inversion  -       n_hat: 2980.2003481604856
+23-04-26 20:41:02 : DEBUG    : etas.inversion  -       i_hat: 0
+23-04-26 20:41:02 : DEBUG    : etas.inversion  -     optimizing parameters
+23-04-26 20:51:45 : DEBUG    : etas.inversion  -     optimization step took 0:10:42.874724
+23-04-26 20:51:45 : INFO     : etas.inversion  -     new parameters:
+23-04-26 20:51:45 : INFO     : etas.inversion  - {   'a': np.float64(2.1275192839885184),
+    'gamma': np.float64(2.335689897418544),
+    'log10_c': np.float64(-3.8911156472522843),
+    'log10_d': np.float64(-2.871770353467695),
+    'log10_iota': None,
+    'log10_k0': np.float64(-3.7875771478965357),
+    'log10_mu': np.float64(-3.5935159248501343),
+    'log10_tau': np.float64(2.9078979813784),
+    'omega': np.float64(-0.1975842694373561),
+    'rho': np.float64(0.5320090677415056)}
+23-04-26 20:51:45 : INFO     : etas.inversion  -     difference to previous: 0.2503242019704685
+23-04-26 20:51:45 : DEBUG    : etas.inversion  -     branching ratio: 0.9948566864816097
+23-04-26 20:51:45 : INFO     : etas.inversion  -   iteration 10
+23-04-26 20:51:45 : DEBUG    : etas.inversion  -     expectation step
+23-04-26 20:51:45 : DEBUG    : etas.inversion  -     calculating gij
+23-04-26 20:51:49 : DEBUG    : etas.inversion  -     calculating Pij
+23-04-26 20:51:52 : DEBUG    : etas.inversion  -     calculating n_hat and l_hat
+23-04-26 20:51:52 : DEBUG    : etas.inversion  -     expectation step took 0:00:07.096181
+23-04-26 20:51:52 : DEBUG    : etas.inversion  -       n_hat: 3192.2967280715957
+23-04-26 20:51:52 : DEBUG    : etas.inversion  -       i_hat: 0
+23-04-26 20:51:52 : DEBUG    : etas.inversion  -     optimizing parameters
+23-04-26 21:04:05 : DEBUG    : etas.inversion  -     optimization step took 0:12:12.412559
+23-04-26 21:04:05 : INFO     : etas.inversion  -     new parameters:
+23-04-26 21:04:05 : INFO     : etas.inversion  - {   'a': np.float64(2.0592684658024907),
+    'gamma': np.float64(2.2442134855405116),
+    'log10_c': np.float64(-3.8845848318199723),
+    'log10_d': np.float64(-2.8748452452281605),
+    'log10_iota': None,
+    'log10_k0': np.float64(-3.7744884965433942),
+    'log10_mu': np.float64(-3.5636581331816894),
+    'log10_tau': np.float64(2.909783153111382),
+    'omega': np.float64(-0.1961207164052905),
+    'rho': np.float64(0.5241161823357944)}
+23-04-26 21:04:05 : INFO     : etas.inversion  -     difference to previous: 0.22352099044918253
+23-04-26 21:04:05 : DEBUG    : etas.inversion  -     branching ratio: 0.9855431205382393
+23-04-26 21:04:05 : INFO     : etas.inversion  -   iteration 11
+23-04-26 21:04:05 : DEBUG    : etas.inversion  -     expectation step
+23-04-26 21:04:05 : DEBUG    : etas.inversion  -     calculating gij
+23-04-26 21:04:09 : DEBUG    : etas.inversion  -     calculating Pij
+23-04-26 21:04:12 : DEBUG    : etas.inversion  -     calculating n_hat and l_hat
+23-04-26 21:04:12 : DEBUG    : etas.inversion  -     expectation step took 0:00:07.449807
+23-04-26 21:04:13 : DEBUG    : etas.inversion  -       n_hat: 3360.5962997716515
+23-04-26 21:04:13 : DEBUG    : etas.inversion  -       i_hat: 0
+23-04-26 21:04:13 : DEBUG    : etas.inversion  -     optimizing parameters
+23-04-26 21:16:02 : DEBUG    : etas.inversion  -     optimization step took 0:11:49.460976
+23-04-26 21:16:02 : INFO     : etas.inversion  -     new parameters:
+23-04-26 21:16:02 : INFO     : etas.inversion  - {   'a': np.float64(1.99804113634894),
+    'gamma': np.float64(2.159112642803281),
+    'log10_c': np.float64(-3.879395497950776),
+    'log10_d': np.float64(-2.874664639830121),
+    'log10_iota': None,
+    'log10_k0': np.float64(-3.76160311373803),
+    'log10_mu': np.float64(-3.541345041098201),
+    'log10_tau': np.float64(2.9114398699489774),
+    'omega': np.float64(-0.1949570838917024),
+    'rho': np.float64(0.5173463455667349)}
+23-04-26 21:16:02 : INFO     : etas.inversion  -     difference to previous: 0.19648677246711266
+23-04-26 21:16:02 : DEBUG    : etas.inversion  -     branching ratio: 0.9781551956318874
+23-04-26 21:16:02 : INFO     : etas.inversion  -   iteration 12
+23-04-26 21:16:02 : DEBUG    : etas.inversion  -     expectation step
+23-04-26 21:16:02 : DEBUG    : etas.inversion  -     calculating gij
+23-04-26 21:16:06 : DEBUG    : etas.inversion  -     calculating Pij
+23-04-26 21:16:09 : DEBUG    : etas.inversion  -     calculating n_hat and l_hat
+23-04-26 21:16:10 : DEBUG    : etas.inversion  -     expectation step took 0:00:07.531679
+23-04-26 21:16:10 : DEBUG    : etas.inversion  -       n_hat: 3495.3885531018195
+23-04-26 21:16:10 : DEBUG    : etas.inversion  -       i_hat: 0
+23-04-26 21:16:10 : DEBUG    : etas.inversion  -     optimizing parameters
+23-04-26 21:28:18 : DEBUG    : etas.inversion  -     optimization step took 0:12:08.108198
+23-04-26 21:28:18 : INFO     : etas.inversion  -     new parameters:
+23-04-26 21:28:18 : INFO     : etas.inversion  - {   'a': np.float64(1.9445395884902805),
+    'gamma': np.float64(2.0830504613703242),
+    'log10_c': np.float64(-3.8752022022231407),
+    'log10_d': np.float64(-2.8727001645922927),
+    'log10_iota': None,
+    'log10_k0': np.float64(-3.749661678680952),
+    'log10_mu': np.float64(-3.524265926315987),
+    'log10_tau': np.float64(2.9129340403029844),
+    'omega': np.float64(-0.19402014289226938),
+    'rho': np.float64(0.5116660354040059)}
+23-04-26 21:28:18 : INFO     : etas.inversion  -     difference to previous: 0.17285347161254133
+23-04-26 21:28:18 : DEBUG    : etas.inversion  -     branching ratio: 0.9722656340505682
+23-04-26 21:28:18 : INFO     : etas.inversion  -   iteration 13
+23-04-26 21:28:18 : DEBUG    : etas.inversion  -     expectation step
+23-04-26 21:28:18 : DEBUG    : etas.inversion  -     calculating gij
+23-04-26 21:28:22 : DEBUG    : etas.inversion  -     calculating Pij
+23-04-26 21:28:25 : DEBUG    : etas.inversion  -     calculating n_hat and l_hat
+23-04-26 21:28:25 : DEBUG    : etas.inversion  -     expectation step took 0:00:07.382400
+23-04-26 21:28:25 : DEBUG    : etas.inversion  -       n_hat: 3604.277346237902
+23-04-26 21:28:25 : DEBUG    : etas.inversion  -       i_hat: 0
+23-04-26 21:28:25 : DEBUG    : etas.inversion  -     optimizing parameters
+23-04-26 21:42:54 : DEBUG    : etas.inversion  -     optimization step took 0:14:28.906597
+23-04-26 21:42:54 : INFO     : etas.inversion  -     new parameters:
+23-04-26 21:42:54 : INFO     : etas.inversion  - {   'a': np.float64(1.89872309687187),
+    'gamma': np.float64(2.0172764866322592),
+    'log10_c': np.float64(-3.8718817471375266),
+    'log10_d': np.float64(-2.869887677600404),
+    'log10_iota': None,
+    'log10_k0': np.float64(-3.7390042953260445),
+    'log10_mu': np.float64(-3.5109431837619107),
+    'log10_tau': np.float64(2.9142735984315737),
+    'omega': np.float64(-0.1932586763443904),
+    'rho': np.float64(0.506999892516014)}
+23-04-26 21:42:54 : INFO     : etas.inversion  -     difference to previous: 0.14847070190742204
+23-04-26 21:42:54 : DEBUG    : etas.inversion  -     branching ratio: 0.9675022546652698
+23-04-26 21:42:54 : INFO     : etas.inversion  -   iteration 14
+23-04-26 21:42:54 : DEBUG    : etas.inversion  -     expectation step
+23-04-26 21:42:54 : DEBUG    : etas.inversion  -     calculating gij
+23-04-26 21:42:58 : DEBUG    : etas.inversion  -     calculating Pij
+23-04-26 21:43:01 : DEBUG    : etas.inversion  -     calculating n_hat and l_hat
+23-04-26 21:43:02 : DEBUG    : etas.inversion  -     expectation step took 0:00:07.492284
+23-04-26 21:43:02 : DEBUG    : etas.inversion  -       n_hat: 3692.6962538756225
+23-04-26 21:43:02 : DEBUG    : etas.inversion  -       i_hat: 0
+23-04-26 21:43:02 : DEBUG    : etas.inversion  -     optimizing parameters
+23-04-26 21:54:19 : DEBUG    : etas.inversion  -     optimization step took 0:11:16.793234
+23-04-26 21:54:19 : INFO     : etas.inversion  -     new parameters:
+23-04-26 21:54:19 : INFO     : etas.inversion  - {   'a': np.float64(1.8600435345952728),
+    'gamma': np.float64(1.9618414961542794),
+    'log10_c': np.float64(-3.8692295751313095),
+    'log10_d': np.float64(-2.866783637503058),
+    'log10_iota': None,
+    'log10_k0': np.float64(-3.729704542528308),
+    'log10_mu': np.float64(-3.5004178001369013),
+    'log10_tau': np.float64(2.9154441269133105),
+    'omega': np.float64(-0.19263632453828633),
+    'rho': np.float64(0.5032354570698323)}
+23-04-26 21:54:19 : INFO     : etas.inversion  -     difference to previous: 0.12525321701490846
+23-04-26 21:54:19 : DEBUG    : etas.inversion  -     branching ratio: 0.9635863201961459
+23-04-26 21:54:19 : INFO     : etas.inversion  -   iteration 15
+23-04-26 21:54:19 : DEBUG    : etas.inversion  -     expectation step
+23-04-26 21:54:19 : DEBUG    : etas.inversion  -     calculating gij
+23-04-26 21:54:23 : DEBUG    : etas.inversion  -     calculating Pij
+23-04-26 21:54:26 : DEBUG    : etas.inversion  -     calculating n_hat and l_hat
+23-04-26 21:54:27 : DEBUG    : etas.inversion  -     expectation step took 0:00:07.668957
+23-04-26 21:54:27 : DEBUG    : etas.inversion  -       n_hat: 3764.602439877388
+23-04-26 21:54:27 : DEBUG    : etas.inversion  -       i_hat: 0
+23-04-26 21:54:27 : DEBUG    : etas.inversion  -     optimizing parameters
+23-04-26 22:05:50 : DEBUG    : etas.inversion  -     optimization step took 0:11:23.146436
+23-04-26 22:05:50 : INFO     : etas.inversion  -     new parameters:
+23-04-26 22:05:50 : INFO     : etas.inversion  - {   'a': np.float64(1.8277029423280737),
+    'gamma': np.float64(1.9159831725351557),
+    'log10_c': np.float64(-3.867101491649926),
+    'log10_d': np.float64(-2.8636725833954264),
+    'log10_iota': None,
+    'log10_k0': np.float64(-3.7216985424379425),
+    'log10_mu': np.float64(-3.4920422665929185),
+    'log10_tau': np.float64(2.916439868555936),
+    'omega': np.float64(-0.19212637717804593),
+    'rho': np.float64(0.5002466263020339)}
+23-04-26 22:05:50 : INFO     : etas.inversion  -     difference to previous: 0.10431410688035075
+23-04-26 22:05:50 : DEBUG    : etas.inversion  -     branching ratio: 0.960330533678046
+23-04-26 22:05:50 : INFO     : etas.inversion  -   iteration 16
+23-04-26 22:05:50 : DEBUG    : etas.inversion  -     expectation step
+23-04-26 22:05:50 : DEBUG    : etas.inversion  -     calculating gij
+23-04-26 22:05:54 : DEBUG    : etas.inversion  -     calculating Pij
+23-04-26 22:05:57 : DEBUG    : etas.inversion  -     calculating n_hat and l_hat
+23-04-26 22:05:57 : DEBUG    : etas.inversion  -     expectation step took 0:00:07.372009
+23-04-26 22:05:57 : DEBUG    : etas.inversion  -       n_hat: 3823.0172190511603
+23-04-26 22:05:57 : DEBUG    : etas.inversion  -       i_hat: 0
+23-04-26 22:05:57 : DEBUG    : etas.inversion  -     optimizing parameters
+23-04-26 22:16:57 : DEBUG    : etas.inversion  -     optimization step took 0:10:59.498398
+23-04-26 22:16:57 : INFO     : etas.inversion  -     new parameters:
+23-04-26 22:16:57 : INFO     : etas.inversion  - {   'a': np.float64(1.8008357671018012),
+    'gamma': np.float64(1.8785257366465924),
+    'log10_c': np.float64(-3.865393151617437),
+    'log10_d': np.float64(-2.8607058803404892),
+    'log10_iota': None,
+    'log10_k0': np.float64(-3.714862835611841),
+    'log10_mu': np.float64(-3.4853551318588396),
+    'log10_tau': np.float64(2.9172597367912143),
+    'omega': np.float64(-0.19170890597414036),
+    'rho': np.float64(0.4979001683648362)}
+23-04-26 22:16:57 : INFO     : etas.inversion  -     difference to previous: 0.0861062931388239
+23-04-26 22:16:57 : DEBUG    : etas.inversion  -     branching ratio: 0.9576033604449227
+23-04-26 22:16:57 : INFO     : etas.inversion  -   iteration 17
+23-04-26 22:16:57 : DEBUG    : etas.inversion  -     expectation step
+23-04-26 22:16:57 : DEBUG    : etas.inversion  -     calculating gij
+23-04-26 22:17:01 : DEBUG    : etas.inversion  -     calculating Pij
+23-04-26 22:17:03 : DEBUG    : etas.inversion  -     calculating n_hat and l_hat
+23-04-26 22:17:04 : DEBUG    : etas.inversion  -     expectation step took 0:00:06.838205
+23-04-26 22:17:04 : DEBUG    : etas.inversion  -       n_hat: 3870.3561277833146
+23-04-26 22:17:04 : DEBUG    : etas.inversion  -       i_hat: 0
+23-04-26 22:17:04 : DEBUG    : etas.inversion  -     optimizing parameters
+23-04-26 22:30:03 : DEBUG    : etas.inversion  -     optimization step took 0:12:59.506417
+23-04-26 22:30:03 : INFO     : etas.inversion  -     new parameters:
+23-04-26 22:30:03 : INFO     : etas.inversion  - {   'a': np.float64(1.7786116069439397),
+    'gamma': np.float64(1.8481600369568156),
+    'log10_c': np.float64(-3.8641007162302494),
+    'log10_d': np.float64(-2.8579467389671716),
+    'log10_iota': None,
+    'log10_k0': np.float64(-3.7090695146070125),
+    'log10_mu': np.float64(-3.480010457841618),
+    'log10_tau': np.float64(2.917915149994173),
+    'omega': np.float64(-0.19137168987984046),
+    'rho': np.float64(0.4960778504986657)}
+23-04-26 22:30:03 : INFO     : etas.inversion  -     difference to previous: 0.0705943787936226
+23-04-26 22:30:03 : DEBUG    : etas.inversion  -     branching ratio: 0.9553158644418414
+23-04-26 22:30:03 : INFO     : etas.inversion  -   iteration 18
+23-04-26 22:30:03 : DEBUG    : etas.inversion  -     expectation step
+23-04-26 22:30:03 : DEBUG    : etas.inversion  -     calculating gij
+23-04-26 22:30:07 : DEBUG    : etas.inversion  -     calculating Pij
+23-04-26 22:30:10 : DEBUG    : etas.inversion  -     calculating n_hat and l_hat
+23-04-26 22:30:11 : DEBUG    : etas.inversion  -     expectation step took 0:00:07.356899
+23-04-26 22:30:11 : DEBUG    : etas.inversion  -       n_hat: 3908.616638169197
+23-04-26 22:30:11 : DEBUG    : etas.inversion  -       i_hat: 0
+23-04-26 22:30:11 : DEBUG    : etas.inversion  -     optimizing parameters
+23-04-26 22:41:22 : DEBUG    : etas.inversion  -     optimization step took 0:11:10.743362
+23-04-26 22:41:22 : INFO     : etas.inversion  -     new parameters:
+23-04-26 22:41:22 : INFO     : etas.inversion  - {   'a': np.float64(1.7602639755091403),
+    'gamma': np.float64(1.823625734162558),
+    'log10_c': np.float64(-3.863077067529252),
+    'log10_d': np.float64(-2.85543139339717),
+    'log10_iota': None,
+    'log10_k0': np.float64(-3.7041684739743563),
+    'log10_mu': np.float64(-3.475738309570426),
+    'log10_tau': np.float64(2.9184279347501465),
+    'omega': np.float64(-0.19109837759635728),
+    'rho': np.float64(0.49466471199542444)}
+23-04-26 22:41:22 : INFO     : etas.inversion  -     difference to previous: 0.057793352946602566
+23-04-26 22:41:22 : DEBUG    : etas.inversion  -     branching ratio: 0.9533977395485042
+23-04-26 22:41:22 : INFO     : etas.inversion  -   iteration 19
+23-04-26 22:41:22 : DEBUG    : etas.inversion  -     expectation step
+23-04-26 22:41:22 : DEBUG    : etas.inversion  -     calculating gij
+23-04-26 22:41:26 : DEBUG    : etas.inversion  -     calculating Pij
+23-04-26 22:41:29 : DEBUG    : etas.inversion  -     calculating n_hat and l_hat
+23-04-26 22:41:30 : DEBUG    : etas.inversion  -     expectation step took 0:00:07.841789
+23-04-26 22:41:30 : DEBUG    : etas.inversion  -       n_hat: 3939.4616536762
+23-04-26 22:41:30 : DEBUG    : etas.inversion  -       i_hat: 0
+23-04-26 22:41:30 : DEBUG    : etas.inversion  -     optimizing parameters
+23-04-26 22:54:37 : DEBUG    : etas.inversion  -     optimization step took 0:13:07.593965
+23-04-26 22:54:37 : INFO     : etas.inversion  -     new parameters:
+23-04-26 22:54:37 : INFO     : etas.inversion  - {   'a': np.float64(1.7451384950932343),
+    'gamma': np.float64(1.8038183161526442),
+    'log10_c': np.float64(-3.862247505293235),
+    'log10_d': np.float64(-2.853156537655045),
+    'log10_iota': None,
+    'log10_k0': np.float64(-3.7000399506011727),
+    'log10_mu': np.float64(-3.4723245085082177),
+    'log10_tau': np.float64(2.9188141652311943),
+    'omega': np.float64(-0.19087890687983058),
+    'rho': np.float64(0.49357702120402597)}
+23-04-26 22:54:37 : INFO     : etas.inversion  -     difference to previous: 0.04727303282832637
+23-04-26 22:54:37 : DEBUG    : etas.inversion  -     branching ratio: 0.951800696808064
+23-04-26 22:54:37 : INFO     : etas.inversion  -   iteration 20
+23-04-26 22:54:37 : DEBUG    : etas.inversion  -     expectation step
+23-04-26 22:54:37 : DEBUG    : etas.inversion  -     calculating gij
+23-04-26 22:54:41 : DEBUG    : etas.inversion  -     calculating Pij
+23-04-26 22:54:44 : DEBUG    : etas.inversion  -     calculating n_hat and l_hat
+23-04-26 22:54:45 : DEBUG    : etas.inversion  -     expectation step took 0:00:07.413570
+23-04-26 22:54:45 : DEBUG    : etas.inversion  -       n_hat: 3964.301095278407
+23-04-26 22:54:45 : DEBUG    : etas.inversion  -       i_hat: 0
+23-04-26 22:54:45 : DEBUG    : etas.inversion  -     optimizing parameters
+23-04-26 23:04:54 : DEBUG    : etas.inversion  -     optimization step took 0:10:09.394932
+23-04-26 23:04:54 : INFO     : etas.inversion  -     new parameters:
+23-04-26 23:04:54 : INFO     : etas.inversion  - {   'a': np.float64(1.7326521002560624),
+    'gamma': np.float64(1.7877949646207378),
+    'log10_c': np.float64(-3.8616159774133236),
+    'log10_d': np.float64(-2.8511225355376837),
+    'log10_iota': None,
+    'log10_k0': np.float64(-3.6965569607460154),
+    'log10_mu': np.float64(-3.469594753509242),
+    'log10_tau': np.float64(2.919105143492921),
+    'omega': np.float64(-0.19070304478028707),
+    'rho': np.float64(0.4927334521385634)}
+23-04-26 23:04:54 : INFO     : etas.inversion  -     difference to previous: 0.03869843064721695
+23-04-26 23:04:54 : DEBUG    : etas.inversion  -     branching ratio: 0.9504721340167
+23-04-26 23:04:54 : INFO     : etas.inversion  -   iteration 21
+23-04-26 23:04:54 : DEBUG    : etas.inversion  -     expectation step
+23-04-26 23:04:54 : DEBUG    : etas.inversion  -     calculating gij
+23-04-26 23:04:58 : DEBUG    : etas.inversion  -     calculating Pij
+23-04-26 23:05:01 : DEBUG    : etas.inversion  -     calculating n_hat and l_hat
+23-04-26 23:05:01 : DEBUG    : etas.inversion  -     expectation step took 0:00:06.906129
+23-04-26 23:05:01 : DEBUG    : etas.inversion  -       n_hat: 3984.284817687471
+23-04-26 23:05:01 : DEBUG    : etas.inversion  -       i_hat: 0
+23-04-26 23:05:01 : DEBUG    : etas.inversion  -     optimizing parameters
+23-04-26 23:14:20 : DEBUG    : etas.inversion  -     optimization step took 0:09:18.763900
+23-04-26 23:14:20 : INFO     : etas.inversion  -     new parameters:
+23-04-26 23:14:20 : INFO     : etas.inversion  - {   'a': np.float64(1.7223910294963043),
+    'gamma': np.float64(1.7748312136418272),
+    'log10_c': np.float64(-3.861102880021604),
+    'log10_d': np.float64(-2.84931817717305),
+    'log10_iota': None,
+    'log10_k0': np.float64(-3.693653803270926),
+    'log10_mu': np.float64(-3.467411009444328),
+    'log10_tau': np.float64(2.9193187347292957),
+    'omega': np.float64(-0.19056245912912073),
+    'rho': np.float64(0.4920907791526131)}
+23-04-26 23:14:20 : INFO     : etas.inversion  -     difference to previous: 0.031626028908517095
+23-04-26 23:14:20 : DEBUG    : etas.inversion  -     branching ratio: 0.9493729900355391
+23-04-26 23:14:20 : INFO     : etas.inversion  -   iteration 22
+23-04-26 23:14:20 : DEBUG    : etas.inversion  -     expectation step
+23-04-26 23:14:20 : DEBUG    : etas.inversion  -     calculating gij
+23-04-26 23:14:25 : DEBUG    : etas.inversion  -     calculating Pij
+23-04-26 23:14:28 : DEBUG    : etas.inversion  -     calculating n_hat and l_hat
+23-04-26 23:14:28 : DEBUG    : etas.inversion  -     expectation step took 0:00:08.127353
+23-04-26 23:14:28 : DEBUG    : etas.inversion  -       n_hat: 4000.3807860986003
+23-04-26 23:14:28 : DEBUG    : etas.inversion  -       i_hat: 0
+23-04-26 23:14:28 : DEBUG    : etas.inversion  -     optimizing parameters
+23-04-26 23:20:56 : DEBUG    : etas.inversion  -     optimization step took 0:06:27.965382
+23-04-26 23:20:56 : INFO     : etas.inversion  -     new parameters:
+23-04-26 23:20:56 : INFO     : etas.inversion  - {   'a': np.float64(1.7139402717770198),
+    'gamma': np.float64(1.7643260738205238),
+    'log10_c': np.float64(-3.8609426913673435),
+    'log10_d': np.float64(-2.8477587606165478),
+    'log10_iota': None,
+    'log10_k0': np.float64(-3.691230392183707),
+    'log10_mu': np.float64(-3.4656600532796813),
+    'log10_tau': np.float64(2.919471328033121),
+    'omega': np.float64(-0.19045487256061025),
+    'rho': np.float64(0.4915866805815283)}
+23-04-26 23:20:56 : INFO     : etas.inversion  -     difference to previous: 0.025614148446636426
+23-04-26 23:20:56 : DEBUG    : etas.inversion  -     branching ratio: 0.9484636051037301
+23-04-26 23:20:56 : INFO     : etas.inversion  -   iteration 23
+23-04-26 23:20:56 : DEBUG    : etas.inversion  -     expectation step
+23-04-26 23:20:56 : DEBUG    : etas.inversion  -     calculating gij
+23-04-26 23:21:00 : DEBUG    : etas.inversion  -     calculating Pij
+23-04-26 23:21:03 : DEBUG    : etas.inversion  -     calculating n_hat and l_hat
+23-04-26 23:21:04 : DEBUG    : etas.inversion  -     expectation step took 0:00:07.092606
+23-04-26 23:21:04 : DEBUG    : etas.inversion  -       n_hat: 4013.341203900972
+23-04-26 23:21:04 : DEBUG    : etas.inversion  -       i_hat: 0
+23-04-26 23:21:04 : DEBUG    : etas.inversion  -     optimizing parameters
+23-04-26 23:29:47 : DEBUG    : etas.inversion  -     optimization step took 0:08:43.753408
+23-04-26 23:29:47 : INFO     : etas.inversion  -     new parameters:
+23-04-26 23:29:47 : INFO     : etas.inversion  - {   'a': np.float64(1.7069873578192816),
+    'gamma': np.float64(1.7557942102296185),
+    'log10_c': np.float64(-3.8604472754401513),
+    'log10_d': np.float64(-2.8464075770613837),
+    'log10_iota': None,
+    'log10_k0': np.float64(-3.68920065524841),
+    'log10_mu': np.float64(-3.464255302066908),
+    'log10_tau': np.float64(2.919595669532125),
+    'omega': np.float64(-0.1903615155360611),
+    'rho': np.float64(0.4911943125425869)}
+23-04-26 23:29:47 : INFO     : etas.inversion  -     difference to previous: 0.02137593174156488
+23-04-26 23:29:47 : DEBUG    : etas.inversion  -     branching ratio: 0.9477160205359862
+23-04-26 23:29:47 : INFO     : etas.inversion  -   iteration 24
+23-04-26 23:29:47 : DEBUG    : etas.inversion  -     expectation step
+23-04-26 23:29:47 : DEBUG    : etas.inversion  -     calculating gij
+23-04-26 23:29:52 : DEBUG    : etas.inversion  -     calculating Pij
+23-04-26 23:29:55 : DEBUG    : etas.inversion  -     calculating n_hat and l_hat
+23-04-26 23:29:55 : DEBUG    : etas.inversion  -     expectation step took 0:00:07.780083
+23-04-26 23:29:55 : DEBUG    : etas.inversion  -       n_hat: 4023.7916177683637
+23-04-26 23:29:55 : DEBUG    : etas.inversion  -       i_hat: 0
+23-04-26 23:29:55 : DEBUG    : etas.inversion  -     optimizing parameters
+23-04-26 23:36:27 : DEBUG    : etas.inversion  -     optimization step took 0:06:31.569894
+23-04-26 23:36:27 : INFO     : etas.inversion  -     new parameters:
+23-04-26 23:36:27 : INFO     : etas.inversion  - {   'a': np.float64(1.7012683107766642),
+    'gamma': np.float64(1.7488567063095957),
+    'log10_c': np.float64(-3.8603472527767435),
+    'log10_d': np.float64(-2.8452526388287427),
+    'log10_iota': None,
+    'log10_k0': np.float64(-3.687518196129259),
+    'log10_mu': np.float64(-3.4631259043738036),
+    'log10_tau': np.float64(2.9196765780204292),
+    'omega': np.float64(-0.19029192687564922),
+    'rho': np.float64(0.4908860916785823)}
+23-04-26 23:36:27 : INFO     : etas.inversion  -     difference to previous: 0.017182086683664916
+23-04-26 23:36:27 : DEBUG    : etas.inversion  -     branching ratio: 0.9471030377446621
+23-04-26 23:36:27 : INFO     : etas.inversion  -   iteration 25
+23-04-26 23:36:27 : DEBUG    : etas.inversion  -     expectation step
+23-04-26 23:36:27 : DEBUG    : etas.inversion  -     calculating gij
+23-04-26 23:36:31 : DEBUG    : etas.inversion  -     calculating Pij
+23-04-26 23:36:33 : DEBUG    : etas.inversion  -     calculating n_hat and l_hat
+23-04-26 23:36:34 : DEBUG    : etas.inversion  -     expectation step took 0:00:06.951327
+23-04-26 23:36:34 : DEBUG    : etas.inversion  -       n_hat: 4032.229241641458
+23-04-26 23:36:34 : DEBUG    : etas.inversion  -       i_hat: 0
+23-04-26 23:36:34 : DEBUG    : etas.inversion  -     optimizing parameters
+23-04-26 23:42:46 : DEBUG    : etas.inversion  -     optimization step took 0:06:12.114644
+23-04-26 23:42:46 : INFO     : etas.inversion  -     new parameters:
+23-04-26 23:42:46 : INFO     : etas.inversion  - {   'a': np.float64(1.6965614851609867),
+    'gamma': np.float64(1.7432037798571671),
+    'log10_c': np.float64(-3.8601990569076263),
+    'log10_d': np.float64(-2.844262586834568),
+    'log10_iota': None,
+    'log10_k0': np.float64(-3.6861179730259015),
+    'log10_mu': np.float64(-3.4622161711711863),
+    'log10_tau': np.float64(2.9197370150458344),
+    'omega': np.float64(-0.19023624340500656),
+    'rho': np.float64(0.49064421640441896)}
+23-04-26 23:42:46 : INFO     : etas.inversion  -     difference to previous: 0.014165952007583693
+23-04-26 23:42:46 : DEBUG    : etas.inversion  -     branching ratio: 0.9466001301526077
+23-04-26 23:42:46 : INFO     : etas.inversion  -   iteration 26
+23-04-26 23:42:46 : DEBUG    : etas.inversion  -     expectation step
+23-04-26 23:42:46 : DEBUG    : etas.inversion  -     calculating gij
+23-04-26 23:42:50 : DEBUG    : etas.inversion  -     calculating Pij
+23-04-26 23:42:52 : DEBUG    : etas.inversion  -     calculating n_hat and l_hat
+23-04-26 23:42:53 : DEBUG    : etas.inversion  -     expectation step took 0:00:06.788352
+23-04-26 23:42:53 : DEBUG    : etas.inversion  -       n_hat: 4039.0456153828954
+23-04-26 23:42:53 : DEBUG    : etas.inversion  -       i_hat: 0
+23-04-26 23:42:53 : DEBUG    : etas.inversion  -     optimizing parameters
+23-04-26 23:52:24 : DEBUG    : etas.inversion  -     optimization step took 0:09:31.118194
+23-04-26 23:52:24 : INFO     : etas.inversion  -     new parameters:
+23-04-26 23:52:24 : INFO     : etas.inversion  - {   'a': np.float64(1.6927019256035316),
+    'gamma': np.float64(1.738584499859989),
+    'log10_c': np.float64(-3.8600463098810196),
+    'log10_d': np.float64(-2.843408812176132),
+    'log10_iota': None,
+    'log10_k0': np.float64(-3.6849589653661945),
+    'log10_mu': np.float64(-3.461482628017541),
+    'log10_tau': np.float64(2.9197812761535),
+    'omega': np.float64(-0.19019058179940515),
+    'rho': np.float64(0.4904579990174933)}
+23-04-26 23:52:24 : INFO     : etas.inversion  -     difference to previous: 0.011654052153221323
+23-04-26 23:52:24 : DEBUG    : etas.inversion  -     branching ratio: 0.9461865452129546
+23-04-26 23:52:24 : INFO     : etas.inversion  -   iteration 27
+23-04-26 23:52:24 : DEBUG    : etas.inversion  -     expectation step
+23-04-26 23:52:24 : DEBUG    : etas.inversion  -     calculating gij
+23-04-26 23:52:28 : DEBUG    : etas.inversion  -     calculating Pij
+23-04-26 23:52:31 : DEBUG    : etas.inversion  -     calculating n_hat and l_hat
+23-04-26 23:52:32 : DEBUG    : etas.inversion  -     expectation step took 0:00:07.335622
+23-04-26 23:52:32 : DEBUG    : etas.inversion  -       n_hat: 4044.556350168053
+23-04-26 23:52:32 : DEBUG    : etas.inversion  -       i_hat: 0
+23-04-26 23:52:32 : DEBUG    : etas.inversion  -     optimizing parameters
+24-04-26 00:04:38 : DEBUG    : etas.inversion  -     optimization step took 0:12:06.704076
+24-04-26 00:04:38 : INFO     : etas.inversion  -     new parameters:
+24-04-26 00:04:38 : INFO     : etas.inversion  - {   'a': np.float64(1.6895004027950289),
+    'gamma': np.float64(1.7347951164967426),
+    'log10_c': np.float64(-3.859788896096496),
+    'log10_d': np.float64(-2.842704594226969),
+    'log10_iota': None,
+    'log10_k0': np.float64(-3.6839862494309212),
+    'log10_mu': np.float64(-3.4608904954287825),
+    'log10_tau': np.float64(2.9198209633671297),
+    'omega': np.float64(-0.19014867778335437),
+    'rho': np.float64(0.49030194182797343)}
+24-04-26 00:04:38 : INFO     : etas.inversion  -     difference to previous: 0.00975503484866766
+24-04-26 00:04:38 : DEBUG    : etas.inversion  -     branching ratio: 0.9458508526083437
+24-04-26 00:04:38 : INFO     : etas.inversion  -   iteration 28
+24-04-26 00:04:38 : DEBUG    : etas.inversion  -     expectation step
+24-04-26 00:04:38 : DEBUG    : etas.inversion  -     calculating gij
+24-04-26 00:04:43 : DEBUG    : etas.inversion  -     calculating Pij
+24-04-26 00:04:45 : DEBUG    : etas.inversion  -     calculating n_hat and l_hat
+24-04-26 00:04:46 : DEBUG    : etas.inversion  -     expectation step took 0:00:07.643466
+24-04-26 00:04:46 : DEBUG    : etas.inversion  -       n_hat: 4049.0547322090815
+24-04-26 00:04:46 : DEBUG    : etas.inversion  -       i_hat: 0
+24-04-26 00:04:46 : DEBUG    : etas.inversion  -     optimizing parameters
+24-04-26 00:10:55 : DEBUG    : etas.inversion  -     optimization step took 0:06:08.501982
+24-04-26 00:10:55 : INFO     : etas.inversion  -     new parameters:
+24-04-26 00:10:55 : INFO     : etas.inversion  - {   'a': np.float64(1.6868893323195722),
+    'gamma': np.float64(1.731723136892678),
+    'log10_c': np.float64(-3.859728155023148),
+    'log10_d': np.float64(-2.8421167392536857),
+    'log10_iota': None,
+    'log10_k0': np.float64(-3.683195394459129),
+    'log10_mu': np.float64(-3.460407738676774),
+    'log10_tau': np.float64(2.9198451849400815),
+    'omega': np.float64(-0.1901202945848699),
+    'rho': np.float64(0.4901812010782006)}
+24-04-26 00:10:55 : INFO     : etas.inversion  -     difference to previous: 0.007778603371162318
+24-04-26 00:10:55 : DEBUG    : etas.inversion  -     branching ratio: 0.9455700258095368
+24-04-26 00:10:55 : INFO     : etas.inversion  -   iteration 29
+24-04-26 00:10:55 : DEBUG    : etas.inversion  -     expectation step
+24-04-26 00:10:55 : DEBUG    : etas.inversion  -     calculating gij
+24-04-26 00:10:58 : DEBUG    : etas.inversion  -     calculating Pij
+24-04-26 00:11:01 : DEBUG    : etas.inversion  -     calculating n_hat and l_hat
+24-04-26 00:11:02 : DEBUG    : etas.inversion  -     expectation step took 0:00:07.154173
+24-04-26 00:11:02 : DEBUG    : etas.inversion  -       n_hat: 4052.6998027394357
+24-04-26 00:11:02 : DEBUG    : etas.inversion  -       i_hat: 0
+24-04-26 00:11:02 : DEBUG    : etas.inversion  -     optimizing parameters
+24-04-26 00:19:58 : DEBUG    : etas.inversion  -     optimization step took 0:08:55.890374
+24-04-26 00:19:58 : INFO     : etas.inversion  -     new parameters:
+24-04-26 00:19:58 : INFO     : etas.inversion  - {   'a': np.float64(1.684738469797706),
+    'gamma': np.float64(1.7291978281310958),
+    'log10_c': np.float64(-3.8596570384594524),
+    'log10_d': np.float64(-2.8416193072652045),
+    'log10_iota': None,
+    'log10_k0': np.float64(-3.6825388422373626),
+    'log10_mu': np.float64(-3.460016950701783),
+    'log10_tau': np.float64(2.919863904227138),
+    'omega': np.float64(-0.19009607356302527),
+    'rho': np.float64(0.49008477344820317)}
+24-04-26 00:19:58 : INFO     : etas.inversion  -     difference to previous: 0.006431427971281101
+24-04-26 00:19:58 : DEBUG    : etas.inversion  -     branching ratio: 0.945343529633765
+24-04-26 00:19:58 : INFO     : etas.inversion  -   iteration 30
+24-04-26 00:19:58 : DEBUG    : etas.inversion  -     expectation step
+24-04-26 00:19:58 : DEBUG    : etas.inversion  -     calculating gij
+24-04-26 00:20:02 : DEBUG    : etas.inversion  -     calculating Pij
+24-04-26 00:20:05 : DEBUG    : etas.inversion  -     calculating n_hat and l_hat
+24-04-26 00:20:06 : DEBUG    : etas.inversion  -     expectation step took 0:00:08.061797
+24-04-26 00:20:06 : DEBUG    : etas.inversion  -       n_hat: 4055.6659608124764
+24-04-26 00:20:06 : DEBUG    : etas.inversion  -       i_hat: 0
+24-04-26 00:20:06 : DEBUG    : etas.inversion  -     optimizing parameters
+24-04-26 00:27:30 : DEBUG    : etas.inversion  -     optimization step took 0:07:23.635567
+24-04-26 00:27:30 : INFO     : etas.inversion  -     new parameters:
+24-04-26 00:27:30 : INFO     : etas.inversion  - {   'a': np.float64(1.6829761456637706),
+    'gamma': np.float64(1.7271314603812438),
+    'log10_c': np.float64(-3.8595960907626825),
+    'log10_d': np.float64(-2.8412062545719277),
+    'log10_iota': None,
+    'log10_k0': np.float64(-3.682000286600647),
+    'log10_mu': np.float64(-3.4596992082173905),
+    'log10_tau': np.float64(2.9198773234664173),
+    'omega': np.float64(-0.19007689282088316),
+    'rho': np.float64(0.4900079565750815)}
+24-04-26 00:27:30 : INFO     : etas.inversion  -     difference to previous: 0.0052684072494851575
+24-04-26 00:27:30 : DEBUG    : etas.inversion  -     branching ratio: 0.9451578601326441
+24-04-26 00:27:30 : INFO     : etas.inversion  -   iteration 31
+24-04-26 00:27:30 : DEBUG    : etas.inversion  -     expectation step
+24-04-26 00:27:30 : DEBUG    : etas.inversion  -     calculating gij
+24-04-26 00:27:34 : DEBUG    : etas.inversion  -     calculating Pij
+24-04-26 00:27:37 : DEBUG    : etas.inversion  -     calculating n_hat and l_hat
+24-04-26 00:27:37 : DEBUG    : etas.inversion  -     expectation step took 0:00:07.329518
+24-04-26 00:27:37 : DEBUG    : etas.inversion  -       n_hat: 4058.0812274119507
+24-04-26 00:27:37 : DEBUG    : etas.inversion  -       i_hat: 0
+24-04-26 00:27:37 : DEBUG    : etas.inversion  -     optimizing parameters
+24-04-26 00:33:53 : DEBUG    : etas.inversion  -     optimization step took 0:06:15.235320
+24-04-26 00:33:53 : INFO     : etas.inversion  -     new parameters:
+24-04-26 00:33:53 : INFO     : etas.inversion  - {   'a': np.float64(1.6815163645152602),
+    'gamma': np.float64(1.7254286875361382),
+    'log10_c': np.float64(-3.8595406277924247),
+    'log10_d': np.float64(-2.840862635752966),
+    'log10_iota': None,
+    'log10_k0': np.float64(-3.6815503017601166),
+    'log10_mu': np.float64(-3.4594406502507384),
+    'log10_tau': np.float64(2.91988959993081),
+    'omega': np.float64(-0.19006063789644165),
+    'rho': np.float64(0.48994284603784866)}
+24-04-26 00:33:53 : INFO     : etas.inversion  -     difference to previous: 0.004363820516085304
+24-04-26 00:33:53 : DEBUG    : etas.inversion  -     branching ratio: 0.9450067920072641
+24-04-26 00:33:53 : INFO     : etas.inversion  -   iteration 32
+24-04-26 00:33:53 : DEBUG    : etas.inversion  -     expectation step
+24-04-26 00:33:53 : DEBUG    : etas.inversion  -     calculating gij
+24-04-26 00:33:56 : DEBUG    : etas.inversion  -     calculating Pij
+24-04-26 00:33:59 : DEBUG    : etas.inversion  -     calculating n_hat and l_hat
+24-04-26 00:34:00 : DEBUG    : etas.inversion  -     expectation step took 0:00:07.267449
+24-04-26 00:34:00 : DEBUG    : etas.inversion  -       n_hat: 4060.0537538529934
+24-04-26 00:34:00 : DEBUG    : etas.inversion  -       i_hat: 0
+24-04-26 00:34:00 : DEBUG    : etas.inversion  -     optimizing parameters
+24-04-26 00:40:57 : DEBUG    : etas.inversion  -     optimization step took 0:06:56.548035
+24-04-26 00:40:57 : INFO     : etas.inversion  -     new parameters:
+24-04-26 00:40:57 : INFO     : etas.inversion  - {   'a': np.float64(1.6803157060145901),
+    'gamma': np.float64(1.724035164529739),
+    'log10_c': np.float64(-3.859504248872225),
+    'log10_d': np.float64(-2.8405774962293755),
+    'log10_iota': None,
+    'log10_k0': np.float64(-3.68117846270172),
+    'log10_mu': np.float64(-3.4592296024256926),
+    'log10_tau': np.float64(2.9198939683412863),
+    'omega': np.float64(-0.19004838752201303),
+    'rho': np.float64(0.48989025403746905)}
+24-04-26 00:40:57 : INFO     : etas.inversion  -     difference to previous: 0.0035677976195865047
+24-04-26 00:40:57 : DEBUG    : etas.inversion  -     branching ratio: 0.9448805574510624
+24-04-26 00:40:57 : INFO     : etas.inversion  -   iteration 33
+24-04-26 00:40:57 : DEBUG    : etas.inversion  -     expectation step
+24-04-26 00:40:57 : DEBUG    : etas.inversion  -     calculating gij
+24-04-26 00:41:00 : DEBUG    : etas.inversion  -     calculating Pij
+24-04-26 00:41:03 : DEBUG    : etas.inversion  -     calculating n_hat and l_hat
+24-04-26 00:41:04 : DEBUG    : etas.inversion  -     expectation step took 0:00:07.155865
+24-04-26 00:41:04 : DEBUG    : etas.inversion  -       n_hat: 4061.6645884123036
+24-04-26 00:41:04 : DEBUG    : etas.inversion  -       i_hat: 0
+24-04-26 00:41:04 : DEBUG    : etas.inversion  -     optimizing parameters
+24-04-26 00:47:15 : DEBUG    : etas.inversion  -     optimization step took 0:06:10.889392
+24-04-26 00:47:15 : INFO     : etas.inversion  -     new parameters:
+24-04-26 00:47:15 : INFO     : etas.inversion  - {   'a': np.float64(1.679337868430091),
+    'gamma': np.float64(1.7228969771208593),
+    'log10_c': np.float64(-3.8594549103752147),
+    'log10_d': np.float64(-2.8403404568114663),
+    'log10_iota': None,
+    'log10_k0': np.float64(-3.6808773872739193),
+    'log10_mu': np.float64(-3.4590573293819697),
+    'log10_tau': np.float64(2.9199030441351965),
+    'omega': np.float64(-0.1900370965305894),
+    'rho': np.float64(0.48985012603254585)}
+24-04-26 00:47:15 : INFO     : etas.inversion  -     difference to previous: 0.002936246170078677
+24-04-26 00:47:15 : DEBUG    : etas.inversion  -     branching ratio: 0.944777608827049
+24-04-26 00:47:15 : INFO     : etas.inversion  -   iteration 34
+24-04-26 00:47:15 : DEBUG    : etas.inversion  -     expectation step
+24-04-26 00:47:15 : DEBUG    : etas.inversion  -     calculating gij
+24-04-26 00:47:19 : DEBUG    : etas.inversion  -     calculating Pij
+24-04-26 00:47:21 : DEBUG    : etas.inversion  -     calculating n_hat and l_hat
+24-04-26 00:47:22 : DEBUG    : etas.inversion  -     expectation step took 0:00:07.094815
+24-04-26 00:47:22 : DEBUG    : etas.inversion  -       n_hat: 4062.9837223727627
+24-04-26 00:47:22 : DEBUG    : etas.inversion  -       i_hat: 0
+24-04-26 00:47:22 : DEBUG    : etas.inversion  -     optimizing parameters
+24-04-26 00:53:19 : DEBUG    : etas.inversion  -     optimization step took 0:05:57.140145
+24-04-26 00:53:19 : INFO     : etas.inversion  -     new parameters:
+24-04-26 00:53:19 : INFO     : etas.inversion  - {   'a': np.float64(1.6785288764232793),
+    'gamma': np.float64(1.721959723696613),
+    'log10_c': np.float64(-3.859424873153142),
+    'log10_d': np.float64(-2.840142175390575),
+    'log10_iota': None,
+    'log10_k0': np.float64(-3.6806264890666447),
+    'log10_mu': np.float64(-3.4589163035595494),
+    'log10_tau': np.float64(2.9199081203005806),
+    'omega': np.float64(-0.19002838332426833),
+    'rho': np.float64(0.4898170512577608)}
+24-04-26 00:53:19 : INFO     : etas.inversion  -     difference to previous: 0.0024133522502070015
+24-04-26 00:53:19 : DEBUG    : etas.inversion  -     branching ratio: 0.9446931662993393
+24-04-26 00:53:19 : INFO     : etas.inversion  -   iteration 35
+24-04-26 00:53:19 : DEBUG    : etas.inversion  -     expectation step
+24-04-26 00:53:19 : DEBUG    : etas.inversion  -     calculating gij
+24-04-26 00:53:23 : DEBUG    : etas.inversion  -     calculating Pij
+24-04-26 00:53:27 : DEBUG    : etas.inversion  -     calculating n_hat and l_hat
+24-04-26 00:53:27 : DEBUG    : etas.inversion  -     expectation step took 0:00:08.005131
+24-04-26 00:53:27 : DEBUG    : etas.inversion  -       n_hat: 4064.0627389246674
+24-04-26 00:53:27 : DEBUG    : etas.inversion  -       i_hat: 0
+24-04-26 00:53:27 : DEBUG    : etas.inversion  -     optimizing parameters
+24-04-26 00:59:12 : DEBUG    : etas.inversion  -     optimization step took 0:05:44.839429
+24-04-26 00:59:12 : INFO     : etas.inversion  -     new parameters:
+24-04-26 00:59:12 : INFO     : etas.inversion  - {   'a': np.float64(1.677859437440887),
+    'gamma': np.float64(1.7211881662299613),
+    'log10_c': np.float64(-3.859384841177267),
+    'log10_d': np.float64(-2.8399836219703283),
+    'log10_iota': None,
+    'log10_k0': np.float64(-3.6804166173551547),
+    'log10_mu': np.float64(-3.45880098222126),
+    'log10_tau': np.float64(2.919911604980114),
+    'omega': np.float64(-0.1900204290945919),
+    'rho': np.float64(0.4897871046396878)}
+24-04-26 00:59:12 : INFO     : etas.inversion  -     difference to previous: 0.0020061604222282314
+24-04-26 00:59:12 : DEBUG    : etas.inversion  -     branching ratio: 0.9446239323704071
+24-04-26 00:59:12 : INFO     : etas.inversion  -   iteration 36
+24-04-26 00:59:12 : DEBUG    : etas.inversion  -     expectation step
+24-04-26 00:59:12 : DEBUG    : etas.inversion  -     calculating gij
+24-04-26 00:59:16 : DEBUG    : etas.inversion  -     calculating Pij
+24-04-26 00:59:19 : DEBUG    : etas.inversion  -     calculating n_hat and l_hat
+24-04-26 00:59:19 : DEBUG    : etas.inversion  -     expectation step took 0:00:06.959799
+24-04-26 00:59:19 : DEBUG    : etas.inversion  -       n_hat: 4064.9504416609216
+24-04-26 00:59:19 : DEBUG    : etas.inversion  -       i_hat: 0
+24-04-26 00:59:19 : DEBUG    : etas.inversion  -     optimizing parameters
+24-04-26 01:07:17 : DEBUG    : etas.inversion  -     optimization step took 0:07:58.151450
+24-04-26 01:07:17 : INFO     : etas.inversion  -     new parameters:
+24-04-26 01:07:17 : INFO     : etas.inversion  - {   'a': np.float64(1.677316746833064),
+    'gamma': np.float64(1.7205606164265548),
+    'log10_c': np.float64(-3.8593610387778834),
+    'log10_d': np.float64(-2.839848230700343),
+    'log10_iota': None,
+    'log10_k0': np.float64(-3.6802476437352842),
+    'log10_mu': np.float64(-3.458706130757031),
+    'log10_tau': np.float64(2.9199150520434087),
+    'omega': np.float64(-0.1900150391962808),
+    'rho': np.float64(0.48976557726894715)}
+24-04-26 01:07:17 : INFO     : etas.inversion  -     difference to previous: 0.001623623497044202
+24-04-26 01:07:17 : DEBUG    : etas.inversion  -     branching ratio: 0.9445664669148233
+24-04-26 01:07:17 : INFO     : etas.inversion  -   iteration 37
+24-04-26 01:07:17 : DEBUG    : etas.inversion  -     expectation step
+24-04-26 01:07:17 : DEBUG    : etas.inversion  -     calculating gij
+24-04-26 01:07:21 : DEBUG    : etas.inversion  -     calculating Pij
+24-04-26 01:07:24 : DEBUG    : etas.inversion  -     calculating n_hat and l_hat
+24-04-26 01:07:25 : DEBUG    : etas.inversion  -     expectation step took 0:00:07.115950
+24-04-26 01:07:25 : DEBUG    : etas.inversion  -       n_hat: 4065.6691746174365
+24-04-26 01:07:25 : DEBUG    : etas.inversion  -       i_hat: 0
+24-04-26 01:07:25 : DEBUG    : etas.inversion  -     optimizing parameters
+24-04-26 01:13:14 : DEBUG    : etas.inversion  -     optimization step took 0:05:49.716057
+24-04-26 01:13:14 : INFO     : etas.inversion  -     new parameters:
+24-04-26 01:13:14 : INFO     : etas.inversion  - {   'a': np.float64(1.6768656110685916),
+    'gamma': np.float64(1.7200370453146543),
+    'log10_c': np.float64(-3.8593434106157107),
+    'log10_d': np.float64(-2.8397370785320355),
+    'log10_iota': None,
+    'log10_k0': np.float64(-3.6801080357390052),
+    'log10_mu': np.float64(-3.458629348968552),
+    'log10_tau': np.float64(2.9199190255753273),
+    'omega': np.float64(-0.1900103956273246),
+    'rho': np.float64(0.48974741510064473)}
+24-04-26 01:13:14 : INFO     : etas.inversion  -     difference to previous: 0.0013466562607883925
+24-04-26 01:13:14 : DEBUG    : etas.inversion  -     branching ratio: 0.9445211635842908
+24-04-26 01:13:14 : INFO     : etas.inversion  -   iteration 38
+24-04-26 01:13:14 : DEBUG    : etas.inversion  -     expectation step
+24-04-26 01:13:14 : DEBUG    : etas.inversion  -     calculating gij
+24-04-26 01:13:18 : DEBUG    : etas.inversion  -     calculating Pij
+24-04-26 01:13:21 : DEBUG    : etas.inversion  -     calculating n_hat and l_hat
+24-04-26 01:13:22 : DEBUG    : etas.inversion  -     expectation step took 0:00:07.434322
+24-04-26 01:13:22 : DEBUG    : etas.inversion  -       n_hat: 4066.2602336005466
+24-04-26 01:13:22 : DEBUG    : etas.inversion  -       i_hat: 0
+24-04-26 01:13:22 : DEBUG    : etas.inversion  -     optimizing parameters
+24-04-26 01:17:48 : DEBUG    : etas.inversion  -     optimization step took 0:04:25.479286
+24-04-26 01:17:48 : INFO     : etas.inversion  -     new parameters:
+24-04-26 01:17:48 : INFO     : etas.inversion  - {   'a': np.float64(1.6764944097066619),
+    'gamma': np.float64(1.7196126388624253),
+    'log10_c': np.float64(-3.859321235312337),
+    'log10_d': np.float64(-2.839648696731751),
+    'log10_iota': None,
+    'log10_k0': np.float64(-3.6799937292543357),
+    'log10_mu': np.float64(-3.458566216680405),
+    'log10_tau': np.float64(2.9199189925235856),
+    'omega': np.float64(-0.19000821764418532),
+    'rho': np.float64(0.4897308745230661)}
+24-04-26 01:17:48 : INFO     : etas.inversion  -     difference to previous: 0.001102355303093161
+24-04-26 01:17:48 : DEBUG    : etas.inversion  -     branching ratio: 0.9444834001452731
+24-04-26 01:17:48 : INFO     : etas.inversion  -   iteration 39
+24-04-26 01:17:48 : DEBUG    : etas.inversion  -     expectation step
+24-04-26 01:17:48 : DEBUG    : etas.inversion  -     calculating gij
+24-04-26 01:17:51 : DEBUG    : etas.inversion  -     calculating Pij
+24-04-26 01:17:54 : DEBUG    : etas.inversion  -     calculating n_hat and l_hat
+24-04-26 01:17:55 : DEBUG    : etas.inversion  -     expectation step took 0:00:07.060437
+24-04-26 01:17:55 : DEBUG    : etas.inversion  -       n_hat: 4066.743483288285
+24-04-26 01:17:55 : DEBUG    : etas.inversion  -       i_hat: 0
+24-04-26 01:17:55 : DEBUG    : etas.inversion  -     optimizing parameters
+24-04-26 01:22:39 : DEBUG    : etas.inversion  -     optimization step took 0:04:44.117903
+24-04-26 01:22:39 : INFO     : etas.inversion  -     new parameters:
+24-04-26 01:22:39 : INFO     : etas.inversion  - {   'a': np.float64(1.6761918386511425),
+    'gamma': np.float64(1.7192779606449053),
+    'log10_c': np.float64(-3.859309959332531),
+    'log10_d': np.float64(-2.839587490240288),
+    'log10_iota': None,
+    'log10_k0': np.float64(-3.6798946651812896),
+    'log10_mu': np.float64(-3.458514606554474),
+    'log10_tau': np.float64(2.9199215624904933),
+    'omega': np.float64(-0.19000293220053197),
+    'rho': np.float64(0.4897139872816572)}
+24-04-26 01:22:39 : INFO     : etas.inversion  -     difference to previous: 0.0008851485952559024
+24-04-26 01:22:39 : DEBUG    : etas.inversion  -     branching ratio: 0.9444488516645974
+24-04-26 01:22:39 : INFO     : etas.inversion  -   stopping here. converged after 40 iterations.
+24-04-26 01:22:39 : INFO     : etas.inversion  -     last expectation step
+24-04-26 01:22:39 : DEBUG    : etas.inversion  -     calculating gij
+24-04-26 01:22:43 : DEBUG    : etas.inversion  -     calculating Pij
+24-04-26 01:22:45 : DEBUG    : etas.inversion  -     calculating n_hat and l_hat
+24-04-26 01:22:46 : DEBUG    : etas.inversion  -     expectation step took 0:00:07.194302
+24-04-26 01:22:46 : INFO     : etas.inversion  -     n_hat: 4067.1414435675006
+24-04-26 01:22:46 : INFO     : etas.inversion  -   Data will be stored in output_data_WHITE/06_zhan/
+	Command being timed: "python invert_etas.py WHITE06"
+	User time (seconds): 8508.05
+	System time (seconds): 15751.06
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 6:45:32
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 9941844
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 9919434017
+	Voluntary context switches: 9702
+	Involuntary context switches: 22779
+	Swaps: 0
+	File system inputs: 380880
+	File system outputs: 18544
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+>>> invert_etas.py WHITE06 finished at Fri Apr 24 01:22:57 CST 2026

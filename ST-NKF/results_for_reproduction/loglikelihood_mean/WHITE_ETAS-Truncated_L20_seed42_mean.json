@@ -1,0 +1,28 @@
+{
+  "catalog": "WHITE",
+  "model": "ETAS-Truncated",
+  "history_length": 20,
+  "seed": 42,
+  "area_km2": 4000.1951077576164,
+  "auxiliary_events": 2196,
+  "scores": {
+    "train": {
+      "n_events": 18544,
+      "mean_total_ll": -4.975043773651123,
+      "mean_temporal_ll": 1.5624498128890991,
+      "mean_spatial_ll": -6.537493705749512
+    },
+    "val": {
+      "n_events": 13811,
+      "mean_total_ll": -4.806090354919434,
+      "mean_temporal_ll": 1.7033945322036743,
+      "mean_spatial_ll": -6.509485244750977
+    },
+    "test": {
+      "n_events": 24079,
+      "mean_total_ll": -3.3995590209960938,
+      "mean_temporal_ll": 1.9692269563674927,
+      "mean_spatial_ll": -5.368785858154297
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "catalog": "WHITE",
+  "model": "ST-NKF",
+  "history_length": 1000,
+  "seed": 42,
+  "area_km2": 4000.1951077576164,
+  "auxiliary_events": 2196,
+  "scores": {
+    "train": {
+      "n_events": 18544,
+      "mean_total_ll": -3.937023162841797,
+      "mean_temporal_ll": 1.6075366735458374,
+      "mean_spatial_ll": -5.544559478759766
+    },
+    "val": {
+      "n_events": 13811,
+      "mean_total_ll": -3.7186295986175537,
+      "mean_temporal_ll": 1.758581519126892,
+      "mean_spatial_ll": -5.477210998535156
+    },
+    "test": {
+      "n_events": 24079,
+      "mean_total_ll": -2.444551467895508,
+      "mean_temporal_ll": 2.0298707485198975,
+      "mean_spatial_ll": -4.474422454833984
+    }
+  }
+}

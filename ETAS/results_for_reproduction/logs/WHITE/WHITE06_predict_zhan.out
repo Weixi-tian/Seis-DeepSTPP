@@ -1,0 +1,61 @@
+>>> predict_etas.py WHITE06 started at Fri Apr 24 01:22:57 CST 2026
+24-04-26 01:23:56 : INFO     : etas.inversion  - INITIALIZING...
+24-04-26 01:23:56 : INFO     : etas.inversion  -   model is named NoName ETAS Model, has ID 0
+24-04-26 01:23:56 : INFO     : etas.inversion  -   Time Window: 
+      2008-01-01 00:00:00 (aux start)
+      2009-01-01 00:00:00 (start)
+      2017-01-01 00:00:00 (end).
+24-04-26 01:23:56 : INFO     : etas.inversion  -   free_productivity: False, free_background: False
+24-04-26 01:23:56 : INFO     : etas.inversion  - PREPARING NoName ETAS Model
+24-04-26 01:23:56 : INFO     : etas.inversion  -   filtering catalog...
+24-04-26 01:23:56 : INFO     : etas.inversion  -   58636 out of 58636 events are within time window.
+24-04-26 01:23:56 : INFO     : etas.inversion  -   Coordinates of region: [array([  33.599, -117.133]), array([  33.966, -116.83 ]), array([  33.554, -116.119]), array([  33.182, -116.429])]
+24-04-26 01:23:56 : INFO     : etas.inversion  - Region has 4000.1951077576164 square km
+24-04-26 01:23:56 : INFO     : etas.inversion  - 58630 events lie within target region.
+24-04-26 01:23:56 : INFO     : etas.inversion  - 58630 events are above completeness.
+Precomputing Intgral
+Done
++----------+---Poisson--+------------+
++---------+---------+---------+
+|     nll |     sll |     tll |
++=========+=========+=========+
+| 6.57953 | -8.2941 | 1.71457 |
++---------+---------+---------+
+/share/home/tianwx/environment/yml/etas-main/etas/evaluation.py:389: RuntimeWarning: divide by zero encountered in log
+  self.LL= np.log(self.lambd) - self.int_lambd
+/share/home/tianwx/environment/yml/etas-main/etas/evaluation.py:390: RuntimeWarning: divide by zero encountered in log
+  self.TLL = np.log(self.lambd_star) - self.int_lambd
+/share/home/tianwx/environment/yml/etas-main/etas/evaluation.py:391: RuntimeWarning: invalid value encountered in subtract
+  self.SLL = self.LL - self.TLL
+24-04-26 01:27:07 : INFO     : etas.inversion  -   Data will be stored in output_data_WHITE/06_zhan/
+area:  4000.1951077576164
++----------+----ETAS----+------------+
++---------+----------+---------+
+|     nll |      sll |     tll |
++=========+==========+=========+
+| 2.29367 | -4.31461 | 2.02095 |
++---------+----------+---------+
+	Command being timed: "python predict_etas.py WHITE06"
+	User time (seconds): 373.32
+	System time (seconds): 208.78
+	Percent of CPU this job got: 231%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 4:11.23
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 252612
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 5
+	Minor (reclaiming a frame) page faults: 107501690
+	Voluntary context switches: 529824
+	Involuntary context switches: 193762
+	Swaps: 0
+	File system inputs: 637960
+	File system outputs: 21720
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+>>> predict_etas.py WHITE06 finished at Fri Apr 24 01:27:09 CST 2026

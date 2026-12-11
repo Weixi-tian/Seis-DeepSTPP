@@ -1,0 +1,30 @@
+{
+  "format_version": 1,
+  "run": {
+    "mode": "empirical",
+    "catalog": "ComCat",
+    "history_length": 20,
+    "seed": 42,
+    "magnitude_cutoff": 2.5,
+    "network": {
+      "size_layer": 5,
+      "size_nn": 32
+    },
+    "catalog_sha256": "5bbbc7cd0146947f730e9d129d6a84c482f5e03930e3b0d563f487e91cd1ab65",
+    "split_days": {
+      "auxiliary_start": 3652.0,
+      "training_start": 5479.0,
+      "validation_start": 12784.0,
+      "testing_start": 16071.0,
+      "testing_end": 18278.0
+    }
+  },
+  "area_km2": 959822.9591782562,
+  "normalization": {
+    "max_time": 15.243501620370807,
+    "max_mag": 7.3,
+    "max_dis": 1510.8067351939478
+  },
+  "background_mu": 2.0268089429009706e-06,
+  "weights_sha256": "7833f18cd1480c527ebbaeb5c746be115bef6ee724ef61659e3be9f8c575661d"
+}

@@ -1,0 +1,28 @@
+{
+  "catalog": "SCEDC",
+  "model": "ST-NKF",
+  "history_length": 300,
+  "seed": 42,
+  "area_km2": 406963.70523318584,
+  "auxiliary_events": 4242,
+  "scores": {
+    "train": {
+      "n_events": 25257,
+      "mean_total_ll": -7.128896713256836,
+      "mean_temporal_ll": 1.3159090280532837,
+      "mean_spatial_ll": -8.444805145263672
+    },
+    "val": {
+      "n_events": 9089,
+      "mean_total_ll": -7.373437404632568,
+      "mean_temporal_ll": 1.1842727661132812,
+      "mean_spatial_ll": -8.557710647583008
+    },
+    "test": {
+      "n_events": 5000,
+      "mean_total_ll": -5.813144683837891,
+      "mean_temporal_ll": 2.0345821380615234,
+      "mean_spatial_ll": -7.847726345062256
+    }
+  }
+}
